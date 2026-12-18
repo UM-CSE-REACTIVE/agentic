@@ -1,4 +1,4 @@
-# UM EECS 498-008 agentic — the assignment repo template
+# UM EECS 498-008 Agentic AI assignment repo template
 
 This repo is the starting point for UM EECS 498-008's three assignments. You
 will clone it (see the getting-started guide), and it becomes the single repo
