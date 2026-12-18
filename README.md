@@ -1,6 +1,6 @@
-# agentic — the assignment repo template
+# UM EECS 498-008 agentic — the assignment repo template
 
-This repo is the starting point for the course's three assignments. You
+This repo is the starting point for UM EECS 498-008's three assignments. You
 will create your own **private** copy of it (via GitHub's *Use this
 template* — see the getting-started guide), name it `agentic`, and it
 becomes the single repo hosting all your tutorials and projects: the
