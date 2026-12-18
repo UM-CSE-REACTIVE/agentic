@@ -1,11 +1,9 @@
 # UM EECS 498-008 agentic — the assignment repo template
 
 This repo is the starting point for UM EECS 498-008's three assignments. You
-will create your own **private** copy of it (via GitHub's *Use this
-template* — see the getting-started guide), name it `agentic`, and it
-becomes the single repo hosting all your tutorials and projects: the
-back end in `harnessd/`, the front ends in `Agent/`, your design
-documents in `plans/`.
+will clone it (see the getting-started guide), and it becomes the single repo
+hosting all your tutorials and projects: the back end in `harnessd/`, the
+front ends in `Agent/`, your design documents in `plans/`.
 
 Everything here is plain markdown. No installers, no dependencies, no
 accounts. The repo layout is the installation.
@@ -50,10 +48,12 @@ design.
 
 ## Start here
 
-1. Create your private copy and install your harness's skills: open
-   exactly one file from `adapters/` matching the agent you use and
-   follow it. The adapters are **unvalidated templates** — verify each
-   step against your harness's own documentation.
+1. Install your harness's skills: open exactly one file from `adapters/`
+   matching the agent you use and follow it. Each adapter states where the
+   repo's `skills/` lands — pi copies them to `~/.agents/skills/`, Claude
+   Code to `.claude/skills/`; the other adapters name their own destinations.
+   The adapters are **unvalidated templates** — verify each step against
+   your harness's own documentation.
 2. Read `WORKFLOW.md` — it is the contract your agent follows: it
    explores, builds artifacts, and asks you only for decisions that
    are yours.
@@ -83,13 +83,15 @@ design document is beats 1, 2, 3 and 5).
 
 ## Keeping current with the course
 
-The course staff may update this template during the semester (skill
-fixes, rule updates). Add the template as a second remote and merge:
+The course staff may update this repo during the semester (skill fixes,
+rule updates). Pick them up from `main` and merge them into your
+assignment branch:
 
 ```bash
-$ git remote add upstream https://github.com/UM-CSE-REACTIVE/agentic
-$ git fetch upstream
-$ git merge upstream/main
+$ git checkout main
+$ git pull
+$ git checkout llmPlay
+$ git merge main
 ```
 
 <hr>
