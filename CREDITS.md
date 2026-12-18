@@ -1,0 +1,28 @@
+# Credits & licenses
+
+Third-party material in this package, with what changed and under
+which license. The package itself is MIT-licensed; see `LICENSE`.
+
+- `skills/grill-me/` — mattpocock/skills `grilling` (MIT;
+  github.com/mattpocock/skills) — rebuilt around a decision-tree
+  interview that ends in a plan draft and a fresh-context audit.
+- `skills/debug/` — obra/superpowers `systematic-debugging` (MIT;
+  github.com/obra/superpowers) — compressed; no fix may land before a
+  root-cause chain exists, and runs need an explicit grant.
+- `skills/review/` — @dietrichgebert/ponytail `ponytail-review` plus
+  its restructuring pass (MIT; github.com/DietrichGebert/ponytail);
+  the pass adapts the "judo" skill from cursor/plugins
+  `thermo-nuclear-code-quality-review` (© 2026 Cursor, MIT;
+  www.skills.sh/cursor/plugins/thermo-nuclear-code-quality-review) —
+  static fork; the machinery that kept the fork synced to upstream was
+  removed.
+- `skills/comprehension/persona.md`, `skills/design-critic/persona.md`
+  — EGM swarm, Apache-2.0 (github.com/google/elephant-goldfish-model;
+  license text: https://www.apache.org/licenses/LICENSE-2.0) —
+  modified: extracted from the swarm as standalone reviewer personas.
+- `skills/*-style/` — Google's Go/Kotlin/Python/Rust/Swift/TS style
+  guides, filtered; upstream github.com/google/styleguide, license
+  CC-BY 3.0 for the guide documents (the repo's Apache-2.0 applies to
+  code samples, which are not redistributed here); CC-BY 3.0 requires
+  attribution — this row satisfies it. Each style file also names its
+  provenance.
