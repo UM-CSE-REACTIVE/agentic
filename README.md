@@ -87,7 +87,7 @@ The course staff may update this template during the semester (skill
 fixes, rule updates). Add the template as a second remote and merge:
 
 ```bash
-$ git remote add upstream <TEMPLATE_REPO_URL>
+$ git remote add upstream https://github.com/UM-CSE-REACTIVE/agentic
 $ git fetch upstream
 $ git merge upstream/main
 ```
