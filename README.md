@@ -91,3 +91,7 @@ $ git remote add upstream https://github.com/UM-CSE-REACTIVE/agentic
 $ git fetch upstream
 $ git merge upstream/main
 ```
+--
+Prepared by Sugih Jamin | Last updated: December 18th, 2026
+
+**Acknowledgments**: *GLM 5.3 Flash helped prepare the template. All structural concepts, technical details, and final editorial decisions remain entirely my responsibility. This work was made possible by the generous kWh support from Neuralwatt. Thank you.*
