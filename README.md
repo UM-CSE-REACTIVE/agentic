@@ -16,6 +16,7 @@ agentic/
 ├── .gitignore           the course ignore rules (build artifacts, caches)
 ├── AGENTS.md            the agent's standing rules (your agent reads this)
 ├── AGENTS-EXEC.md       the permission-to-run-anything protocol
+├── HONOR-CODE-PLEDGE.md the Honor Code Pledge — sign once; submit as a wiki page
 ├── WORKFLOW.md          the design contract (read, not run, by the agent)
 ├── plans/               your design documents, one per homework
 ├── harnessd/            your back end (Ubuntu server)
