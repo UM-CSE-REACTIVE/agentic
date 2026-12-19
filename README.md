@@ -17,11 +17,9 @@ agentic/
 ├── AGENTS-EXEC.md       the permission-to-run-anything protocol
 ├── WORKFLOW.md          the design contract (read, not run, by the agent)
 ├── plans/               your design documents, one per homework
-├── adapters/            one template per harness: skills placement
-│   ├── antigravity.md, claude-code.md, codex.md, opencode.md, pi.md
 ├── harnessd/            your back end (Ubuntu server)
 ├── Agent/               your front ends (iOS SwiftUI, Android Compose)
-└── skills/
+└── .agents/skills/
     ├── grill-me/        converge a settled design into a plan draft
     ├── review/          review a change: bugs, risk, leanness, restructuring
     ├── comprehension/   naive-reader auditor (a persona, not a command)
@@ -48,10 +46,10 @@ design.
 
 ## Start here
 
-1. Install your harness's skills: open exactly one file from `adapters/`
-   matching the agent you use and follow it. Each adapter states where the
-   repo's `skills/` lands — pi copies them to `~/.agents/skills/`, Claude
-   Code to `.claude/skills/`; the other adapters name their own destinations.
+1. Skills install — usually nothing: pi, Codex and Antigravity discover the
+   repo's `.agents/skills/` natively. Claude Code and OpenCode need one command
+   from the repo root: `ln -s ../.agents/skills .claude/skills` (or
+   `.opencode/skills`; `cp -R` works everywhere symlinks don't).
    The adapters are **unvalidated templates** — verify each step against
    your harness's own documentation.
 2. Read `WORKFLOW.md` — it is the contract your agent follows: it

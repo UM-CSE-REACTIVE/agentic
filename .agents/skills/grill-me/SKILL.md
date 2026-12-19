@@ -103,7 +103,7 @@ directory when present); the operator decides. Skip ephemeral reasons
 ## Naive-reader audit
 
 Dispatch a fresh-context child — the `comprehension` skill's persona
-(`skills/comprehension/persona.md`), `Mode: REVIEW` — on the draft path,
+(`.agents/skills/comprehension/persona.md`), `Mode: REVIEW` — on the draft path,
 and nothing else in the brief that could leak session context (its
 entire value is statelessness; never audit inline). On harnesses without
 subagents, open a fresh session and paste the persona file plus the draft

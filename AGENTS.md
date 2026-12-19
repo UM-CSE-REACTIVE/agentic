@@ -98,7 +98,7 @@ improvises.
 ## Generation: style skills
 
 Before writing or reviewing code in a language, load that language's
-style skill (`skills/<lang>-style/SKILL.md`). Each is a filtered public
+style skill (`.agents/skills/<lang>-style/SKILL.md`). Each is a filtered public
 guide: it names what it supersedes and what it keeps — the kept rules
 win over your priors; the file's existing casing and taxonomy win over
 the guide's defaults. The six bundled: `go-style`, `kotlin-style`,
