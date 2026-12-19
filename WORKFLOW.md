@@ -79,13 +79,15 @@ and closes with a stateless naive-reader audit (`comprehension`
 persona, `Mode: REVIEW`). The operator confirms shared understanding
 before the draft lands.
 
-**Optional hostile read.** For plans whose failure modes are operational
+**Required hostile read.** For plans whose failure modes are operational
 — daemons, relays, state machines, concurrency — add one more audit
 before the draft freezes: a fresh-context hostile critic (`design-critic`
 persona, `Mode: REVIEW`) reading the draft for faulty assumptions and
 unmitigated risks, with its standard explicitly bounded by the MRE
 contract so its scalability reflexes stay leashed — Blockers for risks
-the contract forbids mitigating are noise, not findings. The defect
+the contract forbids mitigating are noise, not findings. Adjudicate its findings: design decisions that
+materially affect the plan are yours — record them; findings with no
+material effect on the plan are the agent's to decide. The defect
 classes this catches (an unstated framework default, a registration
 ordering assumption, a resume-semantics assumption) are exactly the
 classes the naive-reader audit does not: comprehension audits clarity,
@@ -103,7 +105,7 @@ implementation second (a homework and its project) — the five beats
 divide across the two parts. The design document is beats 1, 2, 3 and
 5: Declare, Explore, Artifact, then Converge via `/grill-me`, which
 writes the design into `plans/` per the skeleton in `AGENTS.md` and
-closes with the naive-reader audit (the optional hostile read is
+closes with the naive-reader audit (the required hostile read is
 recommended for the most open-ended part of the design — the piece
 with no reference solution). That document is submitted, reviewed, and
 frozen; staff or operator feedback lands on it as annotations.

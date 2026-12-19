@@ -41,3 +41,10 @@ skills stay in this directory and are not listed on the wiki.
 The Honor Code Pledge (`HONOR-CODE-PLEDGE.md` at the repo root) is part
 of the HW1 submission: add a link to it from your Wiki ToC, sign it once,
 and keep it current if your tooling changes.
+
+**Audit records.** The required design-critic pass writes its record to
+`plans/reports/` — findings, then the adjudication (decisions taken,
+findings delegated). The design document's wiki page links to the
+record; the content is never copied into the wiki, and audit records do
+not appear in the Wiki table of contents. The registry carries one line
+per audit (date, scope, adjudication summary).
