@@ -29,3 +29,15 @@ Mark every place the build overrules the design with a
   design with reasons, acceptance-criteria outcomes, and verification
   results (fresh-clone build, interop checks) accumulate here as the
   build proceeds — they feed the project's wiki page at submission.
+
+## Wiki and the graded set
+
+The wiki Home page is a Table of Contents listing the graded pages — the
+pledge page and each tandem's deliverable pages as its assignment spec
+defines them. The graded set is per tandem and may diverge from one
+HW+Project pair to the next. Working papers from `/grill-me` and other
+skills stay in this directory and are not listed on the wiki.
+
+The Honor Code Pledge (`HONOR-CODE-PLEDGE.md` at the repo root) is part
+of the HW1 submission: copy it to its wiki page, sign it once, and keep
+it current if your tooling changes.
