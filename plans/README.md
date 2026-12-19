@@ -39,5 +39,5 @@ HW+Project pair to the next. Working papers from `/grill-me` and other
 skills stay in this directory and are not listed on the wiki.
 
 The Honor Code Pledge (`HONOR-CODE-PLEDGE.md` at the repo root) is part
-of the HW1 submission: copy it to its wiki page, sign it once, and keep
-it current if your tooling changes.
+of the HW1 submission: add a link to it from your Wiki ToC, sign it once,
+and keep it current if your tooling changes.

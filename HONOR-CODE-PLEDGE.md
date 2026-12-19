@@ -1,10 +1,10 @@
 # Honor Code Pledge
 
-Part of the HW1 submission: copy this page into your repo's wiki, select
-`HAVE` or `HAVE NOT`, sign (legal name and UMID) and date it. The pledge
-covers all the work you submit in this course for the entire semester —
-every tutorial and every project — so sign it once, carefully, and keep it
-current if your tooling changes.
+Part of the HW1 submission: add a link to this file from your Wiki ToC,
+then select `HAVE` or `HAVE NOT`, sign (legal name and UMID) and date it
+here. The pledge covers all the work you submit in this course for the
+entire semester — every tutorial and every project — so sign it once,
+carefully, and keep it current if your tooling changes.
 
 ```
 Honor Code Pledge:
