@@ -18,6 +18,8 @@ agentic/
 ├── AGENTS-EXEC.md       the permission-to-run-anything protocol
 ├── HONOR-CODE-PLEDGE.md the Honor Code Pledge — sign once; submit as a wiki page
 ├── WORKFLOW.md          the design contract (read, not run, by the agent)
+├── .claude/skills       → .agents/skills (symlink, for Claude Code)
+├── .opencode/skills     → .agents/skills (symlink, for OpenCode)
 ├── plans/               your design documents, one per homework
 ├── harnessd/            your back end (Ubuntu server)
 ├── Agent/               your front ends (iOS SwiftUI, Android Compose)
@@ -48,10 +50,10 @@ design.
 
 ## Start here
 
-1. Skills install — usually nothing: pi, Codex and Antigravity discover the
-   repo's `.agents/skills/` natively. Claude Code and OpenCode need one command
-   from the repo root: `ln -s ../.agents/skills .claude/skills` (or
-   `.opencode/skills`; `cp -R` works everywhere symlinks don't).
+1. Skills install — nothing: the repo ships `.claude/skills` and `.opencode/skills`
+   as symlinks to `.agents/skills/`, which pi, Codex and Antigravity also discover
+   natively. On Windows, checkouts materialize symlinks as plain text files — there,
+   run `cp -R .agents/skills .claude/skills` (and the `.opencode/skills` variant).
    The adapters are **unvalidated templates** — verify each step against
    your harness's own documentation.
 2. Read `WORKFLOW.md` — it is the contract your agent follows: it
