@@ -1,4 +1,4 @@
-# UM EECS 498-008 Agentic AI assignment repo template
+ Sho# UM EECS 498-008 Agentic AI assignment repo template
 
 This repo is the starting point for UM EECS 498-008's three assignments. You
 will clone it (see the getting-started guide), and it becomes the single repo
@@ -13,6 +13,7 @@ accounts. The repo layout is the installation.
 ```
 agentic/
 ├── README.md            ← you are here
+├── .gitignore           the course ignore rules (build artifacts, caches)
 ├── AGENTS.md            the agent's standing rules (your agent reads this)
 ├── AGENTS-EXEC.md       the permission-to-run-anything protocol
 ├── WORKFLOW.md          the design contract (read, not run, by the agent)
