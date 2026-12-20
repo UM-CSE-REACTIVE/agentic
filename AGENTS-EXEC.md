@@ -1,9 +1,9 @@
 # AGENTS-EXEC.md — the verified-execution protocol
 
 The grant mechanism for the Static Output Only rule in AGENTS.md. The
-operator suspends that rule with the exact command `/exec` (other
-harnesses: an explicit confirmation the agent must request and receive
-before any run). Project execution is then permitted
+operator suspends that rule with the exact command `/exec` — the skill bundled at `.agents/skills/exec/`; an explicit
+confirmation in chat remains the fallback where the skill is
+unavailable. Project execution is then permitted
 under a three-gate protocol, in order. Doctrine: a clean static gate is
 necessary but never sufficient — it establishes type-correctness and
 idiom, not correctness of behavior; every gate exists to cover what the

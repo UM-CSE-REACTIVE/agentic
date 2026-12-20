@@ -70,8 +70,9 @@ grading annotations.
      agent must find the root cause before fixing anything.
    - `/exec` — the grant that lets the agent run code: it suspends the
      write-only default and loads `AGENTS-EXEC.md`'s three-gate
-     protocol. pi-specific; on other harnesses, the harness's approval
-     prompt — your explicit yes — is the grant.
+     protocol. The skill is bundled with the repo — it reaches every harness
+  through `.agents/skills/` or the shipped symlinks; your harness's
+  own approval prompts may still apply.
 
 Granting permission to run code is deliberate: by default the agent writes code but
 never runs it. When it says it needs to run something to verify, reply with an

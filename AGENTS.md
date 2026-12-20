@@ -97,8 +97,10 @@ improvises.
   an explicit execution grant from the operator. A plan is complete as
   soon as file modifications are written. The grant mechanism is
   `AGENTS-EXEC.md` (sibling file): the operator suspends this rule with
-  the exact command `/exec`; on harnesses without it, the operator's
-  explicit yes in chat is the grant. A conversation that merely
+  the exact command `/exec` — the skill bundled at
+  `.agents/skills/exec/`. A conversation that merely discusses
+  validation never triggers it, and the operator's explicit yes in chat
+  remains the fallback grant. A conversation that merely
   discusses validation never triggers either.
 
 ## Generation: style skills
