@@ -70,6 +70,12 @@ Observed failures become the next round of work — each debugged to root
 cause, never symptom-patched. Design converges *through* implementation
 feedback here; this is normal, not failure.
 
+Two skills gate the build's quality, at fixed points: `/review` runs on
+**code**, after implementation and before build, test, and validation —
+its findings report is adjudicated, never auto-applied. `/debug` runs on
+**code**, and only when a bug surfaces — the causal chain before the fix
+is its discipline, everywhere in this workflow.
+
 ### 5. Converge — grill-me closes, then execution
 
 Only when the artifacts and experiments have narrowed the space does
