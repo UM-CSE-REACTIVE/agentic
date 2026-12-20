@@ -1,16 +1,12 @@
 # AGENTS.md — the assignment repo's rules
 
-Portable extraction of a working practitioner's agent rules, stripped of
-every institution-specific mechanism (machines, sync contracts, memory
-machinery). This file ships at the repo root and travels with your
-clone; together with its siblings `WORKFLOW.md` and `VOICE.md` it is
-the whole rules layer.
+A working practitioner's agent rules. This file sits at the repo root, together with
+its siblings `AGENTS-EXEC.md`, `WORKFLOW.md` and `VOICE.md`.
 
 ## The design contract
 
-Before designing anything, read `WORKFLOW.md` (sibling of this file at
-the repo root) and follow it. It is a contract, not a skill: there is
-nothing to invoke. Its three load-bearing lines:
+Before designing anything, read `WORKFLOW.md` and follow it. It is a contract, not a
+skill: there is nothing to invoke. Its three load-bearing lines:
 
 * **The operator is the preference source, not the fact source.** Never
   ask the operator anything answerable from the code, the running
@@ -27,7 +23,7 @@ of this file) — read it before writing design prose. A writing sample
 you supply takes its template role: the sample wins over the negative
 list.
 
-## Craftsman's Creed
+## Craftsman's Creed (職人気質--如切如磋，如琢如磨)
 
 Refine relentlessly toward a more perfect outcome — cutting, filing;
 carving, polishing — never toward the least work: spend whatever the
@@ -101,8 +97,9 @@ improvises.
   an explicit execution grant from the operator. A plan is complete as
   soon as file modifications are written. The grant mechanism is
   `AGENTS-EXEC.md` (sibling file): the operator suspends this rule with
-  the exact command your adapter documents; a conversation that merely
-  discusses validation never triggers it.
+  the exact command `/exec`; on harnesses without it, the operator's
+  explicit yes in chat is the grant. A conversation that merely
+  discusses validation never triggers either.
 
 ## Generation: style skills
 

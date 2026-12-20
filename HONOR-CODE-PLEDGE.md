@@ -11,7 +11,7 @@ Honor Code Pledge:
 
 "I [ HAVE / HAVE NOT ] received aid from an LLM or automated coding 
 assistant on the work I submit in this course. If I received aid, the specific 
-tool used was (specify model and version): [____________________].
+tool used was/were (specify model(s) and version(s)): [____________________].
 Regardless of assistance, I fully understand and can defend all code
 and design choices within my submissions, and I have not concealed 
 any violations of the Honor Code."

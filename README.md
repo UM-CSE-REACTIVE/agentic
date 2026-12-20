@@ -1,7 +1,6 @@
 # UM EECS 498-008 Agentic AI assignment repo template
 
-This repo is the starting point for UM EECS 498-008's assignments. You
-will clone it (see the [getting-started guide](https://reactive.eecs.umich.edu/asns/getting-started-github)), and it becomes the single repo
+This repo is the starting point for UM EECS 498-008's assignments. Clone it (see the [getting-started guide](https://reactive.eecs.umich.edu/asns/getting-started-github)). It is the single repo
 hosting all of your tutorials and projects: 
 - the back end in `harnessd/`, 
 - the front ends in `Agent/`, 
@@ -13,9 +12,9 @@ hosting all of your tutorials and projects:
 ```
 agentic/
 ├── README.md            ← you are here
+├── HONOR-CODE-PLEDGE.md the Honor Code Pledge (you sign this once; submit as a wiki page)
 ├── AGENTS.md            the agent's standing rules (your agent reads this)
 ├── AGENTS-EXEC.md       the permission-to-run-anything protocol (read by agent)
-├── HONOR-CODE-PLEDGE.md the Honor Code Pledge (you sign this once; submit as a wiki page)
 ├── WORKFLOW.md          the design contract (you read, agent enforced)
 ├── Agent/               your front end (iOS SwiftUI, Android Compose)
 ├── harnessd/            your back end (on Ubuntu server)
@@ -25,16 +24,17 @@ agentic/
 ├── .opencode/skills     → .agents/skills (symlink, for OpenCode)
 └── .agents/skills/      (for Antigravity, Codex, pi)
     ├── grill-me/        converge a settled design into a plan draft
-    ├── review/          review a change: bugs, risk, leanness, restructuring
     ├── comprehension/   naive-reader auditor (a EGM persona, not a command)
     ├── design-critic/   hostile risk auditor for operational plans (EGM persona)
+    ├── review/          code review: bugs, risk, leanness, restructuring
+    ├── debug/           root cause before any fix    
     └── {go,py,rs,ts,kotlin,swift}-style/
 ```
 
 ## The assignments
 
-Each project is a two-part pair on its own branch (see the
-getting-started guide for the branch layout):
+Each project is a two-part pair on its own branch (see the getting-started guide for
+the branch layout):
 
 | Assignment | Branch |
 |---|---|
@@ -43,14 +43,14 @@ getting-started guide for the branch layout):
 | HW3 + Project 3 | `llmAction` |
 
 The workflow is the same every time: the homework is the *design document*
-(`WORKFLOW.md`'s' `Declare → Explore → Artifact → Converge`, converged via
+(`WORKFLOW.md`'s `Declare → Explore → Artifact → Converge`, converged via
 `/grill-me`); the project is the *build* (`Prototype → Converge` on the assignment
 branch), resuming from the design document with the teaching staff's feedback and
-grading annotation.
+grading annotations.
 
 ## Start here
 
-1. Skills install: On macOS and Linux, just clone the repo per the getting-started
+1. Skills install: on macOS and Linux, just clone the repo per the getting-started
    instructions, there's nothing extra to do: the repo ships `.claude/skills` and
    `.opencode/skills` as symlinks to `.agents/skills/`, which Antigravity, Codex and
    pi discover natively. On Windows, if your cloned repo does not live completely
@@ -62,25 +62,30 @@ grading annotation.
 3. Type the commands exactly, lowercase:
    - `/grill-me` — when the design space is explored and you want the
      decisions locked into the design document. (Not before — see the
-     trap below.) It applies to design documents.
+     trap below.)
    - `/review` — applies to **code**: run it after implementation,
      before build, test, and validation — it returns a findings report
      you adjudicate.
    - `/debug` — applies to **code**, and only when a bug surfaces; the
      agent must find the root cause before fixing anything.
+   - `/exec` — the grant that lets the agent run code: it suspends the
+     write-only default and loads `AGENTS-EXEC.md`'s three-gate
+     protocol. pi-specific; on other harnesses, the harness's approval
+     prompt — your explicit yes — is the grant.
 
 Granting permission to run code is deliberate: by default the agent writes code but
 never runs it. When it says it needs to run something to verify, reply with an
-explicit yes. The protocol it then follows is in `AGENTS-EXEC.md`.
+explicit yes — or, on pi, type the exact command `/exec`. The protocol it then
+follows is in `AGENTS-EXEC.md`.
 
 ## The one trap
 
 Do not start an assignment with `/grill-me`. That command is the *end*
 of the design process, not the start: it interviews you to lock in
-decisions — and there is nothing to lock in until the agent has
-explored, built you artifacts to choose between, and prototyped the
-risky parts. WORKFLOW.md's five beats run first: Declare → Explore →
-Artifact → Prototype → Converge. `/grill-me` is beat five (and the
+decisions---there is nothing to lock in until you and your agent have
+explored, considered alternatives, and prototyped the
+risky parts. `WORKFLOW.md`'s five beats run first: `Declare → Explore →
+Artifact → Prototype → Converge`. `/grill-me` is beat five (and the
 design document is beats 1, 2, 3 and 5).
 
 ## Keeping current with the course
