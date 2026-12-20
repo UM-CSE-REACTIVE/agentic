@@ -17,5 +17,4 @@ and design choices within my submissions, and I have not concealed
 any violations of the Honor Code."
   
 Signed: _________________________  Date: ___________________
-Signed: _________________________  Date: ___________________
 ```

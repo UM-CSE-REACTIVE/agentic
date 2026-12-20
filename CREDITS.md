@@ -1,7 +1,20 @@
 # Credits & licenses
 
+The package itself is MIT-licensed; see `LICENSE`.
+
+## Template authors
+
+Prepared by Sugih Jamin (December 2026).
+
+**Acknowledgments**: GLM 5.3 Flash helped prepare the template. All
+structural concepts, technical details, and final editorial decisions
+remain entirely the author's responsibility. This work was made
+possible by the generous kWh support from Neuralwatt.
+
+## Third-party material
+
 Third-party material in this package, with what changed and under
-which license. The package itself is MIT-licensed; see `LICENSE`.
+which license.
 
 - `skills/grill-me/` — mattpocock/skills `grilling` (MIT;
   github.com/mattpocock/skills) — rebuilt around a decision-tree

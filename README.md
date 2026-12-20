@@ -107,6 +107,5 @@ $ git merge main
 
 <hr>
 
-Prepared by Sugih Jamin | Last updated: December 18th, 2026
-
-**Acknowledgments**: *GLM 5.3 Flash helped prepare the template. All structural concepts, technical details, and final editorial decisions remain entirely my responsibility. This work was made possible by the generous kWh support from Neuralwatt. Thank you.*
+Prepared by Sugih Jamin — credits and acknowledgements:
+[CREDITS.md](CREDITS.md).
