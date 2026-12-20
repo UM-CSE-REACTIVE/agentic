@@ -62,10 +62,8 @@ the document without you in the room. Write so the cold pass succeeds.
 
 ## AI-tell negative list
 
-Every rule here is attested absent from two corpora of the house's
-published prose — an earlier, hand-authored generation and the current
-one alike. A pattern that appears in both corpora is house voice — it
-stays.
+Every rule here is attested absent from two corpora of the house's published prose. A
+pattern that appears in both corpora is house voice — it stays.
 
 * **Staged run-ups.** "Here's the thing", "Let's dive in", "Here's
   what you need to know" — an announcement of the next sentence. Name
@@ -80,20 +78,19 @@ stays.
   and sign-offs left by an assistant in standalone writing.
 * **Inflated significance.** "game-changer", "milestone", a sweeping
   trend claim over an ordinary change. State the result.
-* **Stock register words** absent from the house's corpora: crucial,
-  robust, delve, landscape (non-geographic), pivotal, testament,
-  underscore, seamless, showcase. Empty praise gives way to detail; a
-  precise technical term stays.
+* **Stock register words**: crucial, robust, delve, landscape 
+  (non-geographic), pivotal, testament, underscore, seamless, showcase.
+  Empty praise gives way to detail; a precise technical term stays.
 
 One weak signal never justifies an edit; a pattern list is a lens, not
 a trigger. The house may also pin what must not be edited away:
 
 * **Voice templates.** The pinned style-exemplar corpus is `AGENTS.md`
   itself — where its prose and this negative list disagree, the prose
-  wins. A writing sample you supply may add to it, never overrule it.
-* **Bold** as inline `**term**` emphasis is house style in both
-  corpora. The `**Term**:` lead-in gloss is a house convention where
-  the house uses it; keep it in prose that already carries it.
+  wins. An operator-supplied writing sample may add to it, never overrule it.
+* **Bold** as inline `**term**` emphasis is house style. The `**Term**:` 
+  lead-in gloss is a house convention where the house uses it; keep it in 
+  prose that already carries it.
 * **Em-dashes** are near-absent from the hand-authored corpus (one line
   in ~7,700). Prefer commas, colons, and sentence splits; a dash only
   for a deliberate interruption. Generic AI-tell lists that flag short
