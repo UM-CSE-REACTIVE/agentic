@@ -3,7 +3,8 @@
 Portable extraction of a working practitioner's agent rules, stripped of
 every institution-specific mechanism (machines, sync contracts, memory
 machinery). This file ships at the repo root and travels with your
-clone; it is the whole rules layer.
+clone; together with its siblings `WORKFLOW.md` and `VOICE.md` it is
+the whole rules layer.
 
 ## The design contract
 
@@ -17,6 +18,11 @@ nothing to invoke. Its two load-bearing lines:
 * **Settle through artifacts and experiments before converging.** Options,
   costs, and breakage go into documents; the smallest runnable thing
   settles what analysis cannot. Convergence interviews come last.
+
+Prose you author for `plans/` and the wiki follows `VOICE.md` (sibling
+of this file) — read it before writing design prose. A writing sample
+you supply takes its template role: the sample wins over the negative
+list.
 
 ## Craftsman's Creed
 
