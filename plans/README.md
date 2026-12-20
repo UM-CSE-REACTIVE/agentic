@@ -28,8 +28,10 @@ Mark every place the build overrules the design with a
   is canonical.
 - **Execution records live in the plan file too**: deviations from the
   design with reasons, acceptance-criteria outcomes, and verification
-  results (fresh-clone build, interop checks) accumulate here as the
-  build proceeds — they feed the project's wiki page at submission.
+  results (fresh-clone build, checks against the running back end and
+  the live LLM — a mocked model verifies wiring, not the game)
+  accumulate here as the build proceeds — they feed the project's wiki
+  page at submission.
 
 ## Wiki and the graded set
 

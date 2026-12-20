@@ -10,11 +10,14 @@ the whole rules layer.
 
 Before designing anything, read `WORKFLOW.md` (sibling of this file at
 the repo root) and follow it. It is a contract, not a skill: there is
-nothing to invoke. Its two load-bearing lines:
+nothing to invoke. Its three load-bearing lines:
 
 * **The operator is the preference source, not the fact source.** Never
   ask the operator anything answerable from the code, the running
   system, or documentation. Ask only for decisions only they can make.
+* **The design documents are the decision record; a gap in them is a
+  question for the team, not a guess for you.** Where they are silent on
+  a behavior, ask — a plausible choice is drift on day one.
 * **Settle through artifacts and experiments before converging.** Options,
   costs, and breakage go into documents; the smallest runnable thing
   settles what analysis cannot. Convergence interviews come last.
