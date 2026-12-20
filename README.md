@@ -27,6 +27,7 @@ agentic/
     ├── comprehension/   naive-reader auditor (a EGM persona, not a command)
     ├── design-critic/   hostile risk auditor for operational plans (EGM persona)
     ├── review/          code review: bugs, risk, leanness, restructuring
+    ├── exec/            build, test, validate
     ├── debug/           root cause before any fix    
     └── {go,py,rs,ts,kotlin,swift}-style/
 ```
@@ -66,18 +67,20 @@ grading annotations.
    - `/review` — applies to **code**: run it after implementation,
      before build, test, and validation — it returns a findings report
      you adjudicate.
+   - `/exec` — grants agent permission to run code: it suspends the
+     write-only default and loads `AGENTS-EXEC.md`'s three-gate
+     protocol; your harness's own approval prompts may still apply.   
    - `/debug` — applies to **code**, and only when a bug surfaces; the
      agent must find the root cause before fixing anything.
-   - `/exec` — the grant that lets the agent run code: it suspends the
-     write-only default and loads `AGENTS-EXEC.md`'s three-gate
-     protocol. The skill is bundled with the repo — it reaches every harness
-  through `.agents/skills/` or the shipped symlinks; your harness's
-  own approval prompts may still apply.
 
 Granting permission to run code is deliberate: by default the agent writes code but
 never runs it. When it says it needs to run something to verify, reply with an
-explicit yes — or, on pi, type the exact command `/exec`. The protocol it then
-follows is in `AGENTS-EXEC.md`.
+explicit yes — or type the exact command `/exec`. The protocol it then follows is 
+in `AGENTS-EXEC.md`. You may need to run two instances of your agent, one on your
+laptop and another on your backend server. Your laptop may not be set up to build,
+validate, test your back-end code (missing HTTPS support and SQLite db, for example)
+and vice versa your server may not be set up to build, validate, text your front-end 
+code (missing Xcode or Android Studio). Hence the explicit `/exec` command.
 
 ## The one trap
 

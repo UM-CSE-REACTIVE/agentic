@@ -1,7 +1,7 @@
 # AGENTS-EXEC.md — the verified-execution protocol
 
 The grant mechanism for the Static Output Only rule in AGENTS.md. The
-operator suspends that rule with the exact command `/exec` — the skill bundled at `.agents/skills/exec/`; an explicit
+operator suspends that rule with the exact command `/exec`; an explicit
 confirmation in chat remains the fallback where the skill is
 unavailable. Project execution is then permitted
 under a three-gate protocol, in order. Doctrine: a clean static gate is
@@ -15,7 +15,7 @@ previous one cannot.
    budget is exhausted, report what was proven and what remains rather
    than overrunning. Apply the strongest static methods available in the
    environment: `clippy` for Rust, `staticcheck`/`vet` for Go, `tsc` for
-   TypeScript, `ruff check` plus a type checker for Python, `detekt` for
+   TypeScript, `ruff check` plus a type checker (`ty`, `basedpyright`, or `pyright`) for Python, `detekt` for
    Kotlin, `swiftc -typecheck` warnings for Swift; the borrow checker and
    type systems carry the memory-safety and null-safety proofs. Reach for
    stronger provers only when a specific property is worth symbolic

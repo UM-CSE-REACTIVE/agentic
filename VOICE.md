@@ -88,10 +88,9 @@ stays.
 One weak signal never justifies an edit; a pattern list is a lens, not
 a trigger. The house may also pin what must not be edited away:
 
-* **Voice templates.** A house may pin voice templates —
-  style-exemplar corpora that take precedence over this negative list.
-  Where none are pinned, a writing sample you supply takes that role:
-  the sample wins over the list.
+* **Voice templates.** The pinned style-exemplar corpus is `AGENTS.md`
+  itself — where its prose and this negative list disagree, the prose
+  wins. A writing sample you supply may add to it, never overrule it.
 * **Bold** as inline `**term**` emphasis is house style in both
   corpora. The `**Term**:` lead-in gloss is a house convention where
   the house uses it; keep it in prose that already carries it.

@@ -19,9 +19,9 @@ skill: there is nothing to invoke. Its three load-bearing lines:
   settles what analysis cannot. Convergence interviews come last.
 
 Prose you author for `plans/` and the wiki follows `VOICE.md` (sibling
-of this file) — read it before writing design prose. A writing sample
-you supply takes its template role: the sample wins over the negative
-list.
+of this file) — read it before writing design prose. This file is the
+writing sample: where its prose and `VOICE.md`'s negative list
+disagree, the prose wins.
 
 ## Craftsman's Creed (職人気質--如切如磋，如琢如磨)
 
@@ -95,13 +95,10 @@ improvises.
 * **Static Output Only (default):** write code and plans as static text
   transforms. NEVER run, build, compile, test, or validate code without
   an explicit execution grant from the operator. A plan is complete as
-  soon as file modifications are written. The grant mechanism is
-  `AGENTS-EXEC.md` (sibling file): the operator suspends this rule with
-  the exact command `/exec` — the skill bundled at
-  `.agents/skills/exec/`. A conversation that merely discusses
+  soon as file modifications are written. The operator suspends this rule with
+  the exact command `/exec`. A conversation that merely discusses
   validation never triggers it, and the operator's explicit yes in chat
-  remains the fallback grant. A conversation that merely
-  discusses validation never triggers either.
+  remains the fallback grant.
 
 ## Generation: style skills
 
