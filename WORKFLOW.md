@@ -11,6 +11,10 @@ For greenfield work — nothing existing to explore — this contract
 inverts: there the operator's upfront answers are the fact source, and
 concept-ideation interviews earn their keep. Do not use this file there.
 
+Audience: this contract binds both parties of the division of labor —
+the coding agent follows it as its rules, and the team follows it as
+their process. **The operator in this document is you, the student.**
+
 ## The five beats
 
 Beats 2–4 are generative, and the stance follows the phase: during
@@ -23,7 +27,10 @@ the maturity of the artifact under it, so the critic fires at beat 5,
 against artifacts that already exist. Beat advancement is **invoked by
 the operator** ("settle it", "converge"), never offered by the agent as
 a standing suggestion — a generative stage the agent is free to exit is
-a stage it will try to exit on the first operator turn.
+a stage it will try to exit on the first operator turn. The artifacts
+these beats produce are the deliverables the assignments grade: the
+design document is the homework's submission, and the build that
+implements it — on the tandem's branch — is the project's.
 
 ### 1. Declare — the operator moves first, and it is not a question
 
@@ -52,7 +59,8 @@ never work a single candidate (produce option N+1 before discussing
 option 1); mine analogous systems for how they solved the same shape of
 problem; invert named constraints ("what if this didn't hold?");
 combine fragments of existing artifacts into new options. The moves run
-free within the MRE contract and the hard boundaries — they generate
+free within the MRE contract — the minimal-runnable-example discipline
+of the Craftsman's Creed — and the hard boundaries — they generate
 options, they do not amend them. The document exists because critique
 needs an artifact: the generative stage's output is precisely what beat
 5's critic will later push against.
