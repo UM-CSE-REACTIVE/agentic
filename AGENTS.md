@@ -1,7 +1,7 @@
 # AGENTS.md — the assignment repo's rules
 
 A working practitioner's agent rules. This file sits at the repo root, together with
-its siblings `AGENTS-EXEC.md`, `WORKFLOW.md` and `AGENTS-VOICE.md`.
+`WORKFLOW.md`; the agent-reference files live under `.agents/`.
 
 ## The design contract
 
@@ -18,9 +18,9 @@ skill: there is nothing to invoke. Its three load-bearing lines:
   costs, and breakage go into documents; the smallest runnable thing
   settles what analysis cannot. Convergence interviews come last.
 
-Prose you author for `plans/` and the wiki follows `AGENTS-VOICE.md` (sibling
-of this file) — read it before writing design prose. This file is the
-writing sample: where its prose and `AGENTS-VOICE.md`'s negative list
+Prose you author for `plans/` and the wiki follows the prose register under
+`.agents/` — read it before writing design prose. This file is the
+writing sample: where its prose and that register's negative list
 disagree, the prose wins.
 
 ## Craftsman's Creed (職人気質--如切如磋，如琢如磨)

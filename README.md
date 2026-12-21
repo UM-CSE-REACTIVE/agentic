@@ -14,7 +14,6 @@ agentic/
 ├── README.md            ← you are here
 ├── HONOR-CODE-PLEDGE.md the Honor Code Pledge (you sign this once; submit as a wiki page)
 ├── AGENTS.md            the agent's standing rules (your agent reads this)
-├── AGENTS-EXEC.md       the permission-to-run-anything protocol (read by agent)
 ├── WORKFLOW.md          the design contract (you read, agent enforced)
 ├── Agent/               your front end (iOS SwiftUI, Android Compose)
 ├── harnessd/            your back end (on Ubuntu server)
@@ -68,15 +67,15 @@ grading annotations.
      before build, test, and validation — it returns a findings report
      you adjudicate.
    - `/exec` — grants agent permission to run code: it suspends the
-     write-only default and loads `AGENTS-EXEC.md`'s three-gate
-     protocol; your harness's own approval prompts may still apply.   
+     write-only default and loads the three-gate protocol; your
+     harness's own approval prompts may still apply.
    - `/debug` — applies to **code**, and only when a bug surfaces; the
      agent must find the root cause before fixing anything.
 
 Granting permission to run code is deliberate: by default the agent writes code but
 never runs it. When it says it needs to run something to verify, reply with an
-explicit yes — or type the exact command `/exec`. The protocol it then follows is 
-in `AGENTS-EXEC.md`. You may need to run two instances of your agent, one on your
+explicit yes — or type the exact command `/exec`. The protocol it then follows is
+the repo's verified-execution protocol. You may need to run two instances of your agent, one on your
 laptop and another on your backend server. Your laptop may not be set up to build,
 validate, test your back-end code (missing HTTPS support and SQLite db, for example)
 and vice versa your server may not be set up to build, validate, text your front-end 
