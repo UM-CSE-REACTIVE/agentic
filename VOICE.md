@@ -92,7 +92,13 @@ a trigger. The house may also pin what must not be edited away:
   lead-in gloss is a house convention where the house uses it; keep it in 
   prose that already carries it.
 * **Em-dashes** are near-absent from the hand-authored corpus (one line
-  in ~7,700). Prefer commas, colons, and sentence splits; a dash only
-  for a deliberate interruption. Generic AI-tell lists that flag short
+  in ~7,700). The dash has exactly two uses, and both fail the
+  substitution test: the corrective redirect ("then goes to explore —
+  not a round of them": the sentence stops to deny the expected
+  continuation) and the emphatic appositive ("are yours — record
+  them": the terse restatement a comma would soften). Everything else —
+  elaboration, enumeration, definition, aside — takes a comma, a
+  colon, or a sentence split; if the substitution reads the same, the
+  dash was not deliberate. Generic AI-tell lists that flag short
   declaratives as machine style do not apply here; the canon's
   sentence discipline governs rhythm.
