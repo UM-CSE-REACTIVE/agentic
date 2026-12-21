@@ -1,7 +1,9 @@
 # UM EECS 498-008 Agentic AI assignment repo template
 
-This repo is the starting point for UM EECS 498-008's assignments. Clone it (see the [getting-started guide](https://reactive.eecs.umich.edu/asns/getting-started-github)). It is the single repo
-hosting all of your tutorials and projects: 
+This repo is the starting point for UM EECS 498-008's assignments. Clone it (see the
+[getting-started
+guide](https://reactive.eecs.umich.edu/asns/getting-started-github)). It is the
+single repo hosting all of your tutorials and projects: 
 - the back end in `harnessd/`, 
 - the front ends in `Agent/`, 
 - design documents in `plans/`, and
@@ -33,7 +35,7 @@ agentic/
 
 ## The assignments
 
-Each project is a two-part pair on its own branch (see the getting-started guide for
+Each assignment is a two-part pair on its own branch (see the *getting-started* guide for
 the branch layout):
 
 | Assignment | Branch |
@@ -45,31 +47,31 @@ the branch layout):
 The workflow is the same every time: the homework is the *design document*
 (`WORKFLOW.md`'s `Declare → Explore → Artifact → Converge`, converged via
 `/grill-me`); the project is the *build* (`Prototype → Converge` on the assignment
-branch), resuming from the design document with the teaching staff's feedback and
-grading annotations.
+branch, built and validated with `/exec`), resuming from the design document with the
+teaching staff's feedback and grading annotations.
 
 ## Start here
 
-1. Skills install: on macOS and Linux, just clone the repo per the getting-started
+1. Skills install: on macOS and Linux, just clone the repo per the *getting-started*
    instructions, there's nothing extra to do: the repo ships `.claude/skills` and
    `.opencode/skills` as symlinks to `.agents/skills/`, which Antigravity, Codex and
    pi discover natively. On Windows, if your cloned repo does not live completely
-   inside WSL, the symlinks may become plain text files; in which case you'd need to
-   run `cp -R .agents/skills .claude/skills` (and the `.opencode/skills` variant).
-2. Read `WORKFLOW.md` — it is the contract your agent follows: it
-   explores, builds artifacts, and asks you for decisions you **must** make to
-   complete the assignments.
+   inside WSL, the symlinks may become plain text files; in which case, you'd need to
+   run `cp -R .agents/skills .claude/skills` (or the `.opencode/skills` variant).
+2. Read `WORKFLOW.md` — it is the contract your agent follows: it explores, builds
+   artifacts, and asks you for decisions you **must** make to complete the
+   assignments.
 3. Type the commands exactly, lowercase:
    - `/grill-me` — when the design space is explored and you want the
-     decisions locked into the design document. (Not before — see the
-     trap below.)
-   - `/review` — applies to **code**: run it after implementation,
+     decisions locked into the *design document* (**not** before — see the
+     *trap* below.)
+   - `/review` — applies to *code*: run it after implementation,
      before build, test, and validation — it returns a findings report
      you adjudicate.
-   - `/exec` — grants agent permission to run code: it suspends the
+   - `/exec` — grants agent permission to build and run code: it suspends the
      write-only default and loads the three-gate protocol; your
      harness's own approval prompts may still apply.
-   - `/debug` — applies to **code**, and only when a bug surfaces; the
+   - `/debug` — applies to *code*, and only when a bug surfaces; the
      agent must find the root cause before fixing anything.
 
 Granting permission to run code is deliberate: by default the agent writes code but
