@@ -107,7 +107,7 @@ ordering assumption, a resume-semantics assumption) are exactly the
 classes the naive-reader audit does not: comprehension audits clarity,
 not risk. One dispatch, once; a second round only on Blockers.
 
-Execution then follows `AGENTS-EXEC.md` under an explicit grant.
+Execution then follows under an explicit grant per the rules layer.
 
 **Termination:** convergence when the operator can state the hypothesis
 in one sentence and the remaining questions are preferences, not facts.
