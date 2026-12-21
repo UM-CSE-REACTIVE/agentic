@@ -8,6 +8,6 @@ part of the course workflow — **do not remove or rename them**.
   never runs it.
 * `AGENTS-VOICE.md` — the prose register your agent follows when it
   writes the design documents and wiki pages.
-* `skills/` — the course skills (`/grill-me`, `/review`, `/debug` and
+* `skills/` — the course skills (`/grill`, `/review`, `/debug` and
   the style guides), discovered natively by pi, Codex and Antigravity,
   and by Claude Code and OpenCode through the shipped symlinks.

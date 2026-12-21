@@ -16,7 +16,7 @@ possible by the generous kWh support from Neuralwatt.
 Third-party material in this package, with what changed and under
 which license.
 
-- `skills/grill-me/` — mattpocock/skills `grilling` (MIT;
+- `skills/grill/` — mattpocock/skills `grilling` (MIT;
   github.com/mattpocock/skills) — rebuilt around a decision-tree
   interview that ends in a plan draft and a fresh-context audit.
 - `skills/debug/` — obra/superpowers `systematic-debugging` (MIT;

@@ -24,8 +24,8 @@ agentic/
 ├── .claude/skills       → .agents/skills (symlink, for Claude Code)
 ├── .opencode/skills     → .agents/skills (symlink, for OpenCode)
 └── .agents/skills/      (for Antigravity, Codex, pi)
-    ├── grill-me/        converge a settled design into a plan draft
-    ├── comprehension/   naive-reader auditor (a EGM persona, not a command)
+    ├── grill/        converge a settled design into a plan draft
+    ├── comprehension/   naive-reader auditor (an EGM persona, not a command)
     ├── design-critic/   hostile risk auditor for operational plans (EGM persona)
     ├── review/          code review: bugs, risk, leanness, restructuring
     ├── exec/            build, test, validate
@@ -46,7 +46,7 @@ the branch layout):
 
 The workflow is the same every time: the homework is the *design document*
 (`WORKFLOW.md`'s `Declare → Explore → Artifact → Converge`, converged via
-`/grill-me`); the project is the *build* (`Prototype → Converge` on the assignment
+`/grill`); the project is the *build* (`Prototype → Converge` on the assignment
 branch, built and validated with `/exec`), resuming from the design document with the
 teaching staff's feedback and grading annotations.
 
@@ -62,7 +62,7 @@ teaching staff's feedback and grading annotations.
    artifacts, and asks you for decisions you **must** make to complete the
    assignments.
 3. Type the commands exactly, lowercase:
-   - `/grill-me` — when the design space is explored and you want the
+   - `/grill` — when the design space is explored and you want the
      decisions locked into the *design document* (**not** before — see the
      *trap* below.)
    - `/review` — applies to *code*: run it after implementation,
@@ -85,12 +85,12 @@ code (missing Xcode or Android Studio). Hence the explicit `/exec` command.
 
 ## The one trap
 
-Do not start an assignment with `/grill-me`. That command is the *end*
+Do not start an assignment with `/grill`. That command is the *end*
 of the design process, not the start: it interviews you to lock in
 decisions---there is nothing to lock in until you and your agent have
 explored, considered alternatives, and prototyped the
 risky parts. `WORKFLOW.md`'s five beats run first: `Declare → Explore →
-Artifact → Prototype → Converge`. `/grill-me` is beat five (and the
+Artifact → Prototype → Converge`. `/grill` is beat five (and the
 design document is beats 1, 2, 3 and 5).
 
 ## Keeping current with the course

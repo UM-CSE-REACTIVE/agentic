@@ -38,7 +38,7 @@ Mark every place the build overrules the design with a
 The wiki Home page is a Table of Contents listing the graded pages — the
 pledge page and each tandem's deliverable pages as its assignment spec
 defines them. The graded set is per tandem and may diverge from one
-HW+Project pair to the next. Working papers from `/grill-me` and other
+HW+Project pair to the next. Working papers from `/grill` and other
 skills stay in this directory and are not listed on the wiki.
 
 The Honor Code Pledge (`HONOR-CODE-PLEDGE.md` at the repo root) is part

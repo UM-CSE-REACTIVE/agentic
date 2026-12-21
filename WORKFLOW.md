@@ -84,10 +84,10 @@ Its findings report is adjudicated, never auto-applied. `/debug` runs on
 **code**, and only when a bug surfaces. The causal chain before the fix
 is its discipline, everywhere in this workflow.
 
-### 5. Converge: grill-me closes, then execution
+### 5. Converge: grill closes, then execution
 
 Only when the artifacts and experiments have narrowed the space does
-the interview shape run: `/grill-me` works the settled frontier into a
+the interview shape run: `/grill` works the settled frontier into a
 design tree, writes the plan draft per the skeleton in `AGENTS.md`,
 and closes with a stateless naive-reader audit (`comprehension`
 persona, `Mode: REVIEW`). The operator confirms shared understanding
@@ -117,7 +117,7 @@ in one sentence and the remaining questions are preferences, not facts.
 When the deliverable is a pair, a design document first and the
 implementation second (a homework and its project), the five beats
 divide across the two parts. The design document is beats 1, 2, 3 and
-5: Declare, Explore, Artifact, then Converge via `/grill-me`, which
+5: Declare, Explore, Artifact, then Converge via `/grill`, which
 writes the design into `plans/` per the skeleton in `AGENTS.md` and
 closes with the naive-reader audit (the required hostile read is
 recommended for the most open-ended part of the design, the piece
@@ -175,6 +175,6 @@ rounds of defect-fixing after the plan was written. It earns that cost
 on systems embedded in existing code, where the design space lives in
 the code and the behavior of running systems. On a greenfield toy
 project it degrades to ceremony. And the order is the point: an
-operator who opens with the convergence interview (`/grill-me` as step
+operator who opens with the convergence interview (`/grill` as step
 one) has misread the whole thing — the interview closes a design that
 exploration settled, it does not open one.

@@ -1,12 +1,12 @@
 ---
-name: grill-me
+name: grill
 description: >
   Stress-test a plan, design, or decision — or develop a bare idea — into
   a settled design tree and a plans/ draft, closed by a stateless
-  naive-reader audit. INVOKED ONLY by the exact command /grill-me typed
+  naive-reader audit. INVOKED ONLY by the exact command /grill typed
   by the operator; never auto-invoke on conversational phrases. This is
   the convergence step of WORKFLOW.md — the operator
-  declares and the agent explores first; grill-me closes what the
+  declares and the agent explores first; grill closes what the
   exploration settled.
 argument-hint: >-
   [draft | design doc | path] — omit: grill the current conversation, or
