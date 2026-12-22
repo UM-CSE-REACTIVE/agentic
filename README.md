@@ -9,6 +9,11 @@ single repo hosting all of your tutorials and projects:
 - design documents in `plans/`, and
 - your submissions for grading in its Wiki.
 
+Models may change during a project, but you may find it simpler to pick *one* coding
+agent for the semester, or at least the duration of a project (Claude with Anthropic
+models, Codex with ChatGPT, Antigravity with Gemini, OpenCode or pi with open-weight
+models).
+
 ## What ships in the template
 
 ```

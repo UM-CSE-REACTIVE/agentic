@@ -1,21 +1,22 @@
 # WORKFLOW.md — the brownfield design contract
 
-A contract, not a skill: plain prose the agent reads, with nothing to
-invoke and no trigger to fire. It describes how design work on an
-**existing codebase** converged in practice. It is the sequence that
-turned a vague "these surfaces should share one front door" complaint
-into a deployed system. The convergence ran through days of exploration,
-artifacts, and running experiments, not upfront questionnaires.
+This workflow describes how *design* work on an **existing codebase**, through days of
+exploration, artifacts, and running experiments.
 
-For greenfield work, where nothing exists to explore, this contract
-inverts: there the operator's upfront answers are the fact source, and
-concept-ideation interviews earn their keep. Do not use this file there.
+For greenfield work, such as 498-002's MDE projects, concept-ideation interviews are
+the fact source. Do not use this workflow for greenfield work, consider the [greenfield workflow](https://github.com/UM-CSE-REACTIVE/embedded) instead.
 
-Audience: this contract binds both parties of the division of labor.
-The coding agent follows it as its rules, and the team follows it as
-their process. **The operator in this document is you, the student.**
+Audience: this contract binds both parties of the division of labor. The coding agent
+follows it as its rules, and the team follows it as their process. **The operator in
+this document is you, the student.**
 
 ## The five beats
+
+Each assignment is a two-part pair: the homework is the *design document*
+(`WORKFLOW.md`'s `Declare → Explore → Artifact → Converge`, converged via `/grill`);
+the project is the *build* (`Prototype → Converge` on the assignment branch, built
+and validated with `/exec`), resuming from the design document with the teaching
+staff's feedback and grading annotations.
 
 Beats 2–4 are generative, and the stance follows the phase. During
 them the only permissible evaluative moves are option synthesis and
@@ -167,14 +168,3 @@ harness has them; separate headless sessions where it does not):
 
 Single-lane work skips all of this: the orchestrator does the work
 itself. Fan out when the plan says so, not by reflex.
-
-## What this workflow costs
-
-It ran hot in practice: multi-day sessions, dozens of commits, five
-rounds of defect-fixing after the plan was written. It earns that cost
-on systems embedded in existing code, where the design space lives in
-the code and the behavior of running systems. On a greenfield toy
-project it degrades to ceremony. And the order is the point: an
-operator who opens with the convergence interview (`/grill` as step
-one) has misread the whole thing — the interview closes a design that
-exploration settled, it does not open one.
