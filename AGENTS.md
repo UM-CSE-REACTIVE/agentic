@@ -93,7 +93,6 @@ improvises.
 
 ## Execution boundaries
 
-
 * **Minimum Reproducible Example (MRE):** the MRE bounds *scope*, not
   craft: the Creed governs every line, and the "perfect outcome" is
   measured against the contract — the common case. Do **not** propose
@@ -116,22 +115,19 @@ improvises.
   validation never triggers it, and the operator's explicit yes in chat
   remains the fallback grant.
 
-## Generation: style skills
+## Generation
 
-Before writing or reviewing code in a language, load that language's
-style skill (`.agents/skills/<lang>-style/SKILL.md`). Each is a filtered public
-guide: it names what it supersedes and what it keeps — the kept rules
-win over your priors; the file's existing casing and taxonomy win over
-the guide's defaults. The six bundled: `go-style`, `kotlin-style`,
-`py-style`, `rs-style`, `swift-style`, `ts-style`.
+* **Style skills:** before writing or reviewing code in a language, load that
+  language's style skill (`.agents/skills/<lang>-style/SKILL.md`). Each is a filtered
+  public guide: it names what it supersedes and what it keeps — the kept rules win
+  over your priors; the file's existing casing and taxonomy win over the guide's
+  defaults. The six bundled: `go-style`, `kotlin-style`, `py-style`, `rs-style`,
+  `swift-style`, `ts-style`.
 
-## Generation: review before shipping
-
-After a coherent body of work exists — a plan executed, a feature
-complete — run `/review` (the `review` skill) before declaring done. It
-checks correctness, safety, load, tests, speed, and leanness, plus one
-restructuring pass. Findings change nothing; the operator decides what
-lands.
+* **Review before shipping:** after a coherent body of work exists — a plan executed,
+  a feature complete — run `/review` (the `review` skill) before declaring done. It
+  checks correctness, safety, load, tests, speed, and leanness, plus one
+  restructuring pass. Findings change nothing; the operator decides what lands.
 
 ## Universal language compliance
 
