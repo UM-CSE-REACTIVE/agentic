@@ -23,14 +23,12 @@ agentic/
 ├── .gitignore           the course gitignore rules (build artifacts, caches)
 ├── .claude/skills       → .agents/skills (symlink, for Claude Code)
 ├── .opencode/skills     → .agents/skills (symlink, for OpenCode)
-├── .agents/skills/      (for Antigravity, Codex, pi)
-│   ├── grill/        converge a settled design into a plan draft
-│   ├── review/          code review: bugs, risk, leanness, restructuring
-│   ├── exec/            build, test, validate
-│   └── debug/           root cause before any fix
-└── .agents/README.md    the full inventory of what ships in .agents/ — the
-    personas and style guides your agent uses without your involvement
-    personas and style guides your agent uses without your involvement
+├── .agents/README.md    inventory of what else ships in .agents/
+└── .agents/skills/      (for Antigravity, Codex, pi)
+    ├── grill/           converge a settled design into a plan draft
+    ├── review/          code review: bugs, risk, leanness, restructuring
+    ├── exec/            build, test, validate
+    └── debug/           root cause before any fix
 ```
 
 ## The assignments
