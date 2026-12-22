@@ -23,7 +23,14 @@ agentic/
 ├── .gitignore           the course gitignore rules (build artifacts, caches)
 ├── .claude/skills       → .agents/skills (symlink, for Claude Code)
 ├── .opencode/skills     → .agents/skills (symlink, for OpenCode)
-├── .agents/skills/      the skills you invoke: /grill, /review, /debug, /exec
+├── .agents/skills/      (for Antigravity, Codex, pi)
+│   ├── grill/        converge a settled design into a plan draft
+│   ├── comprehension/   naive-reader auditor (an EGM persona, not a command)
+│   ├── design-critic/   hostile risk auditor for operational plans (EGM persona)
+│   ├── review/          code review: bugs, risk, leanness, restructuring
+│   ├── exec/            build, test, validate
+│   ├── debug/           root cause before any fix
+│   └── {go,py,rs,ts,kotlin,swift}-style/
 └── .agents/README.md    the full inventory of what ships in .agents/ — the
     personas and style guides your agent uses without your involvement
 ```
