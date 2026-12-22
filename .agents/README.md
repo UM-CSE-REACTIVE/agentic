@@ -11,3 +11,11 @@ part of the course workflow — **do not remove or rename them**.
 * `skills/` — the course skills (`/grill`, `/review`, `/debug` and
   the style guides), discovered natively by pi, Codex and Antigravity,
   and by Claude Code and OpenCode through the shipped symlinks.
+
+The two auditor personas your agent dispatches without your involvement:
+
+* `design-critic/` — the hostile risk auditor, dispatched at the design's
+  convergence (WORKFLOW.md, beat 5). Its findings are adjudicated by the
+  team; the record lives in `plans/reports/`.
+* `{go,py,rs,ts,kotlin,swift}-style/` — the style guides your agent loads
+  before writing or reviewing code in each language.
