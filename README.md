@@ -24,8 +24,8 @@ agentic/
 ├── .claude/skills       → .agents/skills (symlink, for Claude Code)
 ├── .opencode/skills     → .agents/skills (symlink, for OpenCode)
 ├── .agents/skills/      the skills you invoke: /grill, /review, /debug, /exec —
-│   plus `comprehension/`, the naive-reader persona you dispatch for the
-│   Goldfish critique
+│   plus `comprehension/`, the naive-reader auditor the agent dispatches
+│   fresh at every design close (and for the Goldfish critique)
 └── .agents/README.md    the full skill inventory (design-critic and the
     style guides your agent uses without your involvement)
 ```
