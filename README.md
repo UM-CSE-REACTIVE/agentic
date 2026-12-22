@@ -43,10 +43,10 @@ the branch layout):
 | HW3 + Project 3 | `llmAction` |
 
 The workflow is the same every time: the homework is the *design document*
-(`WORKFLOW.md`'s `Declare → Explore → Artifact → Converge`, converged via
-`/grill`); the project is the *build* (`Prototype → Converge` on the assignment
-branch, built and validated with `/exec`), resuming from the design document with the
-teaching staff's feedback and grading annotations.
+(`WORKFLOW.md`'s `Declare → Explore → Artifact → Converge`, converged via `/grill`);
+the project is the *build* (`Prototype → Converge` on the assignment branch, built
+and validated with `/exec`), resuming from the design document with the teaching
+staff's feedback and grading annotations.
 
 ## Start here
 
@@ -72,24 +72,24 @@ teaching staff's feedback and grading annotations.
    - `/debug` — applies to *code*, and only when a bug surfaces; the
      agent must find the root cause before fixing anything.
 
-Granting permission to run code is deliberate: by default the agent writes code but
+Granting permission to run code is deliberate: by default, the agent writes code but
 never runs it. When it says it needs to run something to verify, reply with an
-explicit yes — or type the exact command `/exec`. The protocol it then follows is
-the repo's verified-execution protocol. You may need to run two instances of your agent, one on your
-laptop and another on your backend server. Your laptop may not be set up to build,
-validate, test your back-end code (missing HTTPS support and SQLite db, for example)
-and vice versa your server may not be set up to build, validate, text your front-end 
-code (missing Xcode or Android Studio). Hence the explicit `/exec` command.
+explicit *yes*, or type the exact command `/exec`. The protocol it then follows is
+the repo's verified-execution protocol, documented in `agents/AGENTS-EXEC.md`. You
+may need to run two instances of your agent, one on your laptop and another on your
+backend server. Your laptop may not be set up to build, validate, test your back-end
+code (missing HTTPS support and SQLite db, for example) and vice versa your server
+may not be set up to build, validate, text your front-end code (missing Xcode or
+Android Studio). Hence the explicit `/exec` command.
 
 ## The one trap
 
-Do not start an assignment with `/grill`. That command is the *end*
-of the design process, not the start: it interviews you to lock in
-decisions---there is nothing to lock in until you and your agent have
-explored, considered alternatives, and prototyped the
-risky parts. `WORKFLOW.md`'s five beats run first: `Declare → Explore →
-Artifact → Prototype → Converge`. `/grill` is beat five (and the
-design document is beats 1, 2, 3 and 5).
+Do not start an assignment with `/grill`. That command *completes* the design
+process, not to start it: it interviews you to lock in design decisions---there is
+nothing to lock in until you and your agent have explored, considered alternatives,
+and prototyped the risky parts. `WORKFLOW.md`'s five beats run first: `Declare →
+Explore → Artifact → Prototype → Converge` and `/grill` is beat five (and the design
+document is beats 1, 2, 3 and 5).
 
 ## Keeping current with the course
 
