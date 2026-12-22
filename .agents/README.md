@@ -8,9 +8,17 @@ part of the course workflow — **do not remove or rename them**.
   never runs it.
 * `AGENTS-VOICE.md` — the prose register your agent follows when it
   writes the design documents and wiki pages.
-* `skills/` — the course skills (`/grill`, `/review`, `/debug` and
-  the style guides), discovered natively by pi, Codex and Antigravity,
-  and by Claude Code and OpenCode through the shipped symlinks.
+* `skills/` — the course skills, discovered natively by pi, Codex and
+  Antigravity, and by Claude Code and OpenCode through the shipped
+  symlinks:
+  * `grill/`, `review/`, `debug/`, `exec/` — the skills you invoke (the
+    commands above).
+  * `comprehension/` — the naive-reader auditor persona: dispatched
+    fresh at every design close and for the Goldfish critique.
+  * `design-critic/` — the hostile risk auditor your agent dispatches at
+    the design's convergence; you never invoke it.
+  * `{go,py,rs,ts,kotlin,swift}-style/` — the style guides your agent
+    loads before writing or reviewing code in each language.
 
 The two auditor personas your agent dispatches without your involvement:
 
