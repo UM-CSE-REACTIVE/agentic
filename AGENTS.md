@@ -76,7 +76,23 @@ integration. Every worker brief carries the plan's `invalidation:` line —
 a worker that hits its void condition stops and reports, never
 improvises.
 
+## Environment & Tooling
+
+* **Target:** Back-end deployment: bare-metal Ubuntu; local dev may be different
+  platform not set up for deployment. NEVER suggest Docker, containers, or package
+  managers (`npm`, `pip`, etc.). Surface third-party libraries that would improve
+  performance and/or ergonomics — surfaced means reported for the user's decision,
+  never installed or wired unprompted; approved dependencies are provisioned by
+  the user's own means.
+* **Toolchain Floor:** Generated code targets, at minimum: Swift 6.4, Kotlin 2.4,
+  iOS 27, Android API 37, Go 1.27, Python 3.12, Rust 1.99, TypeScript 7. The floor
+  names the dialect, not API birthdates: emit the floor's replacement wherever an
+  older idiom has one (structured concurrency over DispatchQueue.main); stable APIs
+  with no successor — core stdlib, POSIX — remain valid at any age. Newer releases
+  are adopted when they change the dialect, never chased by version number.
+
 ## Execution boundaries
+
 
 * **Minimum Reproducible Example (MRE):** the MRE bounds *scope*, not
   craft: the Creed governs every line, and the "perfect outcome" is
