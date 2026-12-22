@@ -75,14 +75,8 @@ with dates.
 Where analysis stalls, build the smallest runnable thing that answers
 the open question: a probe, a one-session experiment, a minimal port.
 Observed failures become the next round of work: each debugged to root
-cause, never symptom-patched. Design converges *through* implementation
+cause, never symptom-patched. Design converges *through* the probes'
 feedback here; this is normal, not failure.
-
-Two skills gate the build's quality, at fixed points: `/review` runs on
-**code**, after implementation and before build, test, and validation.
-Its findings report is adjudicated, never auto-applied. `/debug` runs on
-**code**, and only when a bug surfaces. The causal chain before the fix
-is its discipline, everywhere in this workflow.
 
 ### 5. Converge: grill closes, then execution
 
@@ -108,6 +102,12 @@ classes the naive-reader audit does not: comprehension audits clarity,
 not risk. One dispatch, once; a second round only on Blockers.
 
 Execution then follows under an explicit grant per the rules layer.
+
+Two skills gate the delivered code's quality, at fixed points: `/review`
+runs on **code**, after implementation and before build, test, and
+validation — its findings report is adjudicated, never auto-applied.
+`/debug` runs on **code**, and only when a bug surfaces — the causal
+chain before the fix is its discipline, everywhere in this workflow.
 
 **Termination:** convergence when the operator can state the hypothesis
 in one sentence and the remaining questions are preferences, not facts.
