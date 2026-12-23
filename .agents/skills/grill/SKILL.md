@@ -17,7 +17,8 @@ argument-hint: >-
 
 Interview protocol ported from mattpocock/skills `grilling`
 (productivity); restructured to terminate in a project-plans draft and
-an egm-comprehension audit.
+an egm-comprehension audit. Last compared against upstream @ `688f28b`
+(2026-12-15): grill is a superset — no upstream content missing.
 
 Interview the operator relentlessly until shared understanding is
 reached. Map the subject as a **design tree**: every decision branches
