@@ -48,10 +48,10 @@ the branch layout):
 | HW3 + Project 3 | `llmAction` |
 
 The workflow is the same every time: the homework is the *design document*
-(`WORKFLOW.md`'s `Declare → Explore → Artifact → Converge`, converged via `/grill`);
-the project is the *build* (`Prototype → Converge` on the assignment branch, built
-and validated with `/exec`), resuming from the design document with the teaching
-staff's feedback and grading annotations.
+(`WORKFLOW.md`'s five beats, `Declare → Explore → Artifact → Confirm →
+Converge`, converged via `/grill`); the project is the *implementation* on the
+assignment branch, built and validated with `/exec`, resuming from the design
+document with the teaching staff's feedback and grading annotations.
 
 ## Start here
 
@@ -92,9 +92,9 @@ Android Studio). Hence the explicit `/exec` command.
 Do not start an assignment with `/grill`. That command *completes* the design
 process, not to start it: it interviews you to lock in design decisions---there is
 nothing to lock in until you and your agent have explored, considered alternatives,
-and prototyped the risky parts. `WORKFLOW.md`'s five beats run first: `Declare →
-Explore → Artifact → Prototype → Converge` and `/grill` is beat five (and the design
-document is beats 1, 2, 3 and 5).
+and confirmed the risky assumptions. `WORKFLOW.md`'s five beats run first: `Declare →
+Explore → Artifact → Confirm → Converge` and `/grill` is beat five — all five
+beats are the design document.
 
 ## Keeping current with the course
 

@@ -66,21 +66,61 @@ Every rule here is attested absent from two corpora of the house's published pro
 pattern that appears in both corpora is house voice — it stays.
 
 * **Staged run-ups.** "Here's the thing", "Let's dive in", "Here's
-  what you need to know" — an announcement of the next sentence. Name
-  the thing instead.
+  what you need to know", "I'm thrilled to announce", "Honestly?", and
+  the "the part" stand-ins ("the hard part is X", "the part worth
+  sharing") — an announcement of, or pointer to, the next sentence.
+  Name the thing instead.
+* **False candor.** "to be honest", "in all honesty", "honestly
+  speaking", "let me be honest" — honesty theater prefacing a plain
+  statement. The corpora never preface claims with honesty markers;
+  say the thing.
 * **Not-X-but-Y framing** where the negative half invents a position
   nobody took. A real contrast whose both halves inform the reader
   stands ("…is `username`, not just `message`").
 * **Straw-man rebuttals.** "You might think…", "I'm not saying…",
-  "some might say" — arguing with an objection nobody raised. Keep a
+  "some might say", "don't get me wrong", "a tempting approach would
+  be" — arguing with an objection nobody raised. Keep a
   tradeoff the reader faces.
-* **Chatbot residue.** "Great question!", "I hope this helps", offers
-  and sign-offs left by an assistant in standalone writing.
+* **Chatbot residue.** "Great question!", "You're absolutely right",
+  "I hope this helps", "Want me to go deeper?", offers and sign-offs
+  left by an assistant in standalone writing.
 * **Inflated significance.** "game-changer", "milestone", a sweeping
-  trend claim over an ordinary change. State the result.
+  trend claim over an ordinary change; an imagined stranger's reaction
+  that dramatizes a result; stock sections on challenges, awards, and
+  future prospects. State the result.
 * **Stock register words**: crucial, robust, delve, landscape 
-  (non-geographic), pivotal, testament, underscore, seamless, showcase.
+  (non-geographic), pivotal, testament, underscore, seamless, showcase,
+  enduring, intricate, tapestry, meaningful.
   Empty praise gives way to detail; a precise technical term stays.
+* **One-line closers and dramatic fragments.** A verdict that repeats
+  the paragraph ("That's the real win", "Let that sink in", "This
+  matters because", a closing "Overall"/"Ultimately" summary) goes;
+  the same event drawn into tiny sentences with a one-line payoff goes
+  back together. After an example, stop — don't write the moral it
+  already showed. Keep a consequence the reader couldn't infer and a
+  deliberate interruption or change of mind.
+* **Sayings that sound deep.** "At its core", "what really matters",
+  "the deeper issue", "the currency of" — an invented metaphor
+  dressing an ordinary claim as profound. Say what happened. Distinct
+  from the figures-of-speech rule above: a deployed figure stands;
+  this bans additions that coin one to inflate.
+* **Shallow -ing riders.** "…, underscoring/highlighting/reflecting/
+  showcasing the …" — an interpretive rider asserting what a fact
+  means. Keep an actual consequence; cut the asserted significance.
+* **Forced triads.** Three items padded until the list sounds
+  complete; the same move across paragraphs (example, imagined
+  benefit, lesson). Keep three real items with their order and weight.
+* **Repeated sentence openings.** Consecutive sentences mechanically
+  repeating the subject, or a paragraph running the same sequence of
+  moves. Deliberate rhythm stays ("She came. She saw. She conquered."
+  works as written).
+* **Borrowed authority.** "Experts say" standing in for an argument.
+  Name the source and what it said, or drop the appeal; real citations
+  and audience figures stay.
+* **Writing about the document.** "The table below compares",
+  "compiled from" — narration about drafting, sourcing, or layout
+  that adds nothing for the reader. Keep provenance, reproduction
+  methods, and conventions the reader can't infer.
 
 One weak signal never justifies an edit; a pattern list is a lens, not
 a trigger. The house may also pin what must not be edited away:
@@ -99,6 +139,8 @@ a trigger. The house may also pin what must not be edited away:
   them": the terse restatement a comma would soften). Everything else —
   elaboration, enumeration, definition, aside — takes a comma, a
   colon, or a sentence split; if the substitution reads the same, the
-  dash was not deliberate. Generic AI-tell lists that flag short
+  dash was not deliberate. Numeric ranges and established notation
+  (20–25 °C, pp. 12–18) keep their dashes; the ban covers dashes
+  joining clauses. Generic AI-tell lists that flag short
   declaratives as machine style do not apply here; the canon's
   sentence discipline governs rhythm.

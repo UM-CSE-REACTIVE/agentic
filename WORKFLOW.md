@@ -13,10 +13,10 @@ this document is you, the student.**
 ## The five beats
 
 Each assignment is a two-part pair: the homework is the *design document*
-(`WORKFLOW.md`'s `Declare → Explore → Artifact → Converge`, converged via `/grill`);
-the project is the *build* (`Prototype → Converge` on the assignment branch, built
-and validated with `/exec`), resuming from the design document with the teaching
-staff's feedback and grading annotations.
+(`WORKFLOW.md`'s five beats, `Declare → Explore → Artifact → Confirm →
+Converge`, converged via `/grill`); the project is the *implementation* on the
+assignment branch, built and validated with `/exec`, resuming from the design
+document with the teaching staff's feedback and grading annotations.
 
 Beats 2–4 are generative, and the stance follows the phase. During
 them the only permissible evaluative moves are option synthesis and
@@ -28,10 +28,9 @@ the maturity of the artifact under it, so the critic fires at beat 5,
 against artifacts that already exist. Beat advancement is **invoked by
 the operator** ("settle it", "converge"), never offered by the agent as
 a standing suggestion. A generative stage the agent is free to exit is
-a stage it will try to exit on the first operator turn. The artifacts
-these beats produce are the deliverables the assignments grade: the
-design document is the homework's submission, and the build that
-implements it, on the tandem's branch, is the project's.
+a stage it will try to exit on the first operator turn. The document
+these beats produce is the homework's submission; the implementation
+that builds from it, on the tandem's branch, is the project's.
 
 ### 1. Declare: the operator moves first, and it is not a question
 
@@ -71,13 +70,16 @@ boundary, which appetite for disruption. Preference and veto are the
 operator's real contributions; write them down as settled decisions
 with dates.
 
-### 4. Prototype: experiments become the frontier
+### 4. Confirm: experiments become the frontier
 
 Where analysis stalls, build the smallest runnable thing that answers
 the open question: a probe, a one-session experiment, a minimal port.
 Observed failures become the next round of work: each debugged to root
 cause, never symptom-patched. Design converges *through* the probes'
-feedback here; this is normal, not failure.
+feedback here; this is normal, not failure. What a probe disproves
+folds back into stages 2 and 3 — nothing is frozen yet, so there is
+nothing to deviate from, and convergence does not proceed until the
+disproof is resolved.
 
 ### 5. Converge: grill closes, then execution
 
@@ -102,37 +104,43 @@ ordering assumption, a resume-semantics assumption) are exactly the
 classes the naive-reader audit does not: comprehension audits clarity,
 not risk. One dispatch, once; a second round only on Blockers.
 
-Execution then follows under an explicit grant per the rules layer.
+A finding that reopens the design sends the work back to stages 2 and
+3; convergence re-runs on the revised frontier, within the dispatch
+bounds above, until the audits pass or the operator decides to move on.
 
-Two skills gate the delivered code's quality, at fixed points: `/review`
-runs on **code**, after implementation and before build, test, and
-validation — its findings report is adjudicated, never auto-applied.
-`/debug` runs on **code**, and only when a bug surfaces — the causal
-chain before the fix is its discipline, everywhere in this workflow.
+Execution then follows under an explicit grant per the rules layer, in
+two stages. **Implementation** builds from the frozen design and loops
+on `/review`: the skill runs on **code**, after implementation and
+before build, test, and validation; its findings report is adjudicated,
+never auto-applied, and the address-and-rebuild cycle repeats until the
+operator moves on. **Validation** is `/exec`, the three-gate protocol:
+build, run, test, and validate, with `/debug` on **code** and only when
+a bug surfaces — the causal chain before the fix is its discipline,
+everywhere in this workflow — repeating until validated.
 
 **Termination:** convergence when the operator can state the hypothesis
 in one sentence and the remaining questions are preferences, not facts.
 
-## Two-part assignments: design document, then build
+## Two-part assignments: design document, then implementation
 
 When the deliverable is a pair, a design document first and the
-implementation second (a homework and its project), the five beats
-divide across the two parts. The design document is beats 1, 2, 3 and
-5: Declare, Explore, Artifact, then Converge via `/grill`, which
-writes the design into `plans/` per the skeleton in `AGENTS.md` and
-closes with the naive-reader audit (the required hostile read is
-recommended for the most open-ended part of the design, the piece
-with no reference solution). That document is submitted, reviewed, and
-frozen; staff or operator feedback lands on it as annotations.
+implementation second (a homework and its project), all five beats
+serve the design document: Declare, Explore, Artifact, Confirm,
+then Converge via `/grill`, which writes the design into `plans/` per
+the skeleton in `AGENTS.md` and closes with the naive-reader audit
+(the required hostile read is recommended for the most open-ended part
+of the design, the piece with no reference solution). That document is
+submitted, reviewed, and frozen; staff or operator feedback lands on
+it as annotations.
 
-The implementation part is the remaining beat: Prototype, executed on
-the assignment's own branch per the execution shape below, resuming
-from the frozen, annotated design. Convergence feedback that surfaces
-during the build is normal (beat 4 exists for it): an assumption the
-code disproves, a seam that will not hold. It is recorded as a
-`[DEVIATION: …]` against the design, never silently absorbed. The
-guiding rule: **design decisions are made once, in the design
-document; the build may deviate, but only on the record.**
+The implementation is not a beat. It is the stage that resumes from
+the frozen, annotated design, executed on the assignment's own branch
+per the execution shape below. Surprises that surface during it — an
+assumption the code disproves, a seam that will not hold — are
+recorded as a `[DEVIATION: …]` against the design, never silently
+absorbed. The guiding rule: **design decisions are made once, in the
+design document; the implementation may deviate, but only on the
+record.**
 
 ## Executing the plan: one orchestrator, cold-context lanes
 

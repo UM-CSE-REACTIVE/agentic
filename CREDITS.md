@@ -39,3 +39,7 @@ which license.
   code samples, which are not redistributed here); CC-BY 3.0 requires
   attribution — this row satisfies it. Each style file also names its
   provenance.
+- `.agents/AGENTS-VOICE.md` — prose-canon negative-list patterns adapted
+  from blader/humanizer (MIT; github.com/blader/humanizer) —
+  re-admitted against the course's own prose corpora; humanizer's
+  add-facts license and reply-mode guidance excluded.
