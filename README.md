@@ -1,18 +1,13 @@
-# UM EECS 498-008 Agentic AI assignment repo template
+# UM EECS 498 Agentic AI tutorials and ULCS projects repo template
 
-This repo is the starting point for UM EECS 498-008's assignments. Clone it (see the
-[getting-started
-guide](https://reactive.eecs.umich.edu/asns/getting-started-github)). It is the
-single repo hosting all of your tutorials and projects: 
-- the back end in `harnessd/`, 
-- the front ends in `Agent/`, 
-- design documents in `plans/`, and
-- your submissions for grading in its Wiki.
+A downloadable design workflow for UM EECS 498-00\[28\]'s tutorials and 008's ULCS
+projects. The workflow comprises the rules, skills, and folders to hold the design
+plans, back-end `harnessd`, and front-end `Agent` code.
 
-Models may change during a project, but you may find it simpler to pick *one* coding
-agent for the semester, or at least the duration of a project (Claude with Anthropic
-models, Codex with ChatGPT, Antigravity with Gemini, OpenCode or pi with open-weight
-models).
+We assume you have created a private repository from this course template following
+the [getting-started guide](https://agentic.eecs.umich.edu/getting-started-github)
+and cloned your repo locally. Everything the workflow produces lives in your
+repository: this `README.md`, `WORKFLOW.md`, and the subfolders below.
 
 ## What ships in the template
 
@@ -36,46 +31,68 @@ agentic/
     └── debug/           root cause before any fix
 ```
 
-## The assignments
+## The ULCS projects
 
-Each assignment is a two-part pair on its own branch (see the *getting-started* guide for
-the branch layout):
+Each ULCS project is a two-part pair on its own branch, as shown in the
+*getting-started* guide. The homework part is the *design phase*, comprising the
+`Declare → Explore → Artifact → Confirm → Converge` stages of the workflow. The
+`Converge` stage concludes by you invoking the `/grill` skill of the workflow.
+Address any issues brought up by `/grill` and repeat the `Artifact → Confirm →
+Converge` stages as many times as necessary. Once you're satisfied with the output of
+`/grill`, post your design document in `plans/` to your repo's Wiki and submit it for
+grading. 
 
-| Assignment | Branch |
-|---|---|
-| HW1 + Project 1 | `llmPlay` |
-| HW2 + Project 2 | `llmContext` |
-| HW3 + Project 3 | `llmAction` |
+Building the project itself is the *implementation phase*, comprising the `Code` and
+`Validate` stages. Before starting the *implementation phase*, fold in the teaching
+staff's feedback and grading annotations to your *design document*. Then have your
+agent code your implementation based on the updated design document. Invoke the
+`/review` skill on your code, address any issues found and repeat until you're
+satisfied. Then run `/exec` on your code to build and validate your implementation.
+When a bug is found, `/exec` will automatically run the `/debug` skill to find its
+root cause. You can also run this `/debug` skill manually if you want.
 
-The workflow is the same every time: the homework is the *design document*
-(`WORKFLOW.md`'s five beats, `Declare → Explore → Artifact → Confirm →
-Converge`, converged via `/grill`); the project is the *implementation* on the
-assignment branch, built and validated with `/exec`, resuming from the design
-document with the teaching staff's feedback and grading annotations.
+## Installation
 
-## Start here
+Models may change during a project, but you may find it simpler to pick *one* coding
+agent for the semester, or at least the duration of a project (Claude with Anthropic
+models, Codex with ChatGPT, Antigravity with Gemini, OpenCode or pi with open-weight
+models).
 
-1. Skills install: on macOS and Linux, just clone the repo per the *getting-started*
-   instructions, there's nothing extra to do: the repo ships `.claude/skills` and
-   `.opencode/skills` as symlinks to `.agents/skills/`, which Antigravity, Codex and
-   pi discover natively. On Windows, if your cloned repo does not live completely
-   inside WSL, the symlinks may become plain text files; in which case, you'd need to
-   run `cp -R .agents/skills .claude/skills` (or the `.opencode/skills` variant).
-2. Read `WORKFLOW.md` — it is the contract your agent follows: it explores, builds
-   artifacts, and asks you for decisions you **must** make to complete the
-   assignments.
-3. Type the commands exactly, lowercase:
-   - `/grill` — when the design space is explored and you want the
-     decisions locked into the *design document* (**not** before — see the
-     *trap* below.)
-   - `/review` — applies to *code*: run it after implementation,
-     before build, test, and validation — it returns a findings report
-     you adjudicate.
-   - `/exec` — grants agent permission to build and run code: it suspends the
-     write-only default and loads the three-gate protocol; your
-     harness's own approval prompts may still apply.
-   - `/debug` — applies to *code*, and only when a bug surfaces; the
-     agent must find the root cause before fixing anything.
+**Step 1 — pick your harness.** The repo ships `.claude/skills` and
+`.opencode/skills` as symlinks to `.agents/skills/`, which pi, Codex and Antigravity
+also discover natively. On Windows, if your cloned repo does not live completely
+inside WSL, the symlinks may become plain text files; in which case, you'd need to
+run `cp -R .agents/skills .claude/skills` (or the `.opencode/skills` variant).
+
+If your harness is not listed: point it at the `AGENTS.md` at the repo root and
+concatenate `.agents/skills/*/SKILL.md` into one `SKILLS.md` the agent can be pointed
+at.
+
+Where this workflow's rules conflict with an existing rules file, this workflow's
+rules win within the purview of the workflow — the course brownfield agentic design
+work; outside that purview the existing file stands.
+
+**NOTE.** The native-discovery claims are verified against each harness's current
+documentation; verify against your harness's own docs if anything misbehaves.
+
+**Step 2 — open your project repo in your agent** and start a session. The agent now
+carries the rules. Tell it: "read `WORKFLOW.md` and start beat 1." The contract tells
+the agent how to behave for the rest of the project: it explores, builds artifacts,
+and asks you for decisions you **must** make to complete the assignments; it never
+writes code before beat 6. You must read `WORKFLOW.md` also to familiarize yourself
+with the cadence of the workflow.
+
+**Step 3 — know the commands.** Type them exactly, lowercase:
+
+- `/grill` — when the design space is explored and you want the decisions locked into
+  the *design document* (**not** before — see the *trap* below).
+- `/review` — applies to *code*: run it after implementation, before build, test, and
+  validation — it returns a findings report you adjudicate.
+- `/exec` — grants agent permission to build and run code: it suspends the write-only
+  default and loads the three-gate protocol; your harness's own approval prompts may
+  still apply.
+- `/debug` — applies to *code*, and only when a bug surfaces; the agent must find the
+  root cause before fixing anything.
 
 Granting permission to run code is deliberate: by default, the agent writes code but
 never runs it. When it says it needs to run something to verify, reply with an
@@ -93,14 +110,14 @@ Do not start an assignment with `/grill`. That command *completes* the design
 process, not to start it: it interviews you to lock in design decisions---there is
 nothing to lock in until you and your agent have explored, considered alternatives,
 and confirmed the risky assumptions. `WORKFLOW.md`'s five beats run first: `Declare →
-Explore → Artifact → Confirm → Converge` and `/grill` is beat five — all five
-beats are the design document.
+Explore → Artifact → Confirm → Converge` and `/grill` is beat five — all five beats
+are the design document. Code submissions come after the design, code review, and validation sessions, so no code is graded before the design has survived review and
+testing.
 
 ## Keeping current with the course
 
-The course staff may update this repo during the semester (skill fixes,
-rule updates). Pick them up from `main` and merge them into your
-assignment branch:
+The course staff may update this repo during the semester (skill fixes, rule
+updates). Pick them up from `main` and merge them into your assignment branch:
 
 ```bash
 $ git checkout main
