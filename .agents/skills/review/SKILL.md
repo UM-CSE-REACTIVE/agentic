@@ -58,7 +58,10 @@ Changes no code.
    security, data writes, a bug fix) with no test that fails when it
    breaks. One good test, not coverage.
 5. **Speed:** big slowdowns are problems. Small wins (work repeated in a
-   hot loop) are suggestions; some software counts every millisecond.
+   hot loop) are suggestions; some software counts every millisecond. A
+   non-obvious speed finding is a handoff, not a claim: name the
+   workload, the metric, and the bound — it is validated by measurement
+   under the exec grant, never asserted from reasoning alone.
 6. **Lean:** code that should not exist or should be smaller.
    - delete: dead code, unused options, speculative features
    - reuse: the repo already has this helper (name the path)
