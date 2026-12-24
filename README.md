@@ -31,26 +31,6 @@ agentic/
     └── debug/           root cause before any fix
 ```
 
-## The ULCS projects
-
-Each ULCS project is a two-part pair on its own branch, as shown in the
-*getting-started* guide. The homework part is the *design phase*, comprising the
-`Declare → Explore → Artifact → Confirm → Converge` stages of the workflow. The
-`Converge` stage concludes by you invoking the `/grill` skill of the workflow.
-Address any issues brought up by `/grill` and repeat the `Artifact → Confirm →
-Converge` stages as many times as necessary. Once you're satisfied with the output of
-`/grill`, post your design document in `plans/` to your repo's Wiki and submit it for
-grading. 
-
-Building the project itself is the *implementation phase*, comprising the `Code` and
-`Validate` stages. Before starting the *implementation phase*, fold in the teaching
-staff's feedback and grading annotations to your *design document*. Then have your
-agent code your implementation based on the updated design document. Invoke the
-`/review` skill on your code, address any issues found and repeat until you're
-satisfied. Then run `/exec` on your code to build and validate your implementation.
-When a bug is found, `/exec` will automatically run the `/debug` skill to find its
-root cause. You can also run this `/debug` skill manually if you want.
-
 ## Installation
 
 Models may change during a project, but you may find it simpler to pick *one* coding
@@ -88,7 +68,7 @@ with the cadence of the workflow.
   the *design document* (**not** before — see the *trap* below).
 - `/review` — applies to *code*: run it after implementation, before build, test, and
   validation — it returns a findings report you adjudicate.
-- `/exec` — grants agent permission to build and run code: it suspends the write-only
+- `/exec` — grants agent permission to build and run *code*: it suspends the write-only
   default and loads the three-gate protocol; your harness's own approval prompts may
   still apply.
 - `/debug` — applies to *code*, and only when a bug surfaces; the agent must find the
