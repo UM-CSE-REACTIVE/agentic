@@ -35,9 +35,12 @@ previous one cannot.
 2. **Dynamic gate (residue only):** run solely to validate dynamic
    behaviors static analysis cannot capture — concurrency interleavings,
    I/O, timing, external systems, environment interactions, and
-   algorithmic behavior over representative inputs. Each run must name
-   the specific unprovable property it exercises; no exploratory "let's
-   see what happens" runs.
+   algorithmic behavior over representative inputs. One property is
+   pre-named for user-facing features: the first-stranger pass —
+   exercise the delivered feature the way a first-time user would,
+   unaided, so the new button actually does something. Each run must
+   name the specific unprovable property it exercises; no exploratory
+   "let's see what happens" runs.
 3. **Final gate:** one concluding empirical run confirming the real
    environment does not contradict the formal gate's assumptions
    (toolchain versions, config, data shape). A contradiction voids the
