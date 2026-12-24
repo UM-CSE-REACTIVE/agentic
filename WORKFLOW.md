@@ -161,7 +161,11 @@ surface during either stage — an assumption the code disproves, a
 seam that will not hold — are recorded as a `[DEVIATION: …]` against
 the design, never silently absorbed. The guiding rule: **design
 decisions are made once, in the design document; the implementation
-may deviate, but only on the record.**
+may deviate, but only on the record.** The build procedure needs no
+inventing: it is the execution shape at the end of this file plus the
+rules layer — size the work (one lane unless the plan fans out),
+implement under the execution protocol, record deviations as they
+surface, and hand the result to `/review` before validation.
 
 ## Executing the plan: one orchestrator, cold-context lanes
 
