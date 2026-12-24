@@ -38,13 +38,10 @@ previous one cannot.
    algorithmic behavior over representative inputs. One property is
    pre-named for user-facing features: the first-stranger pass —
    exercise the delivered feature the way a first-time user would,
-   unaided, so the new button actually does something. A Speed finding
-   carried from a review names its workload, metric, and bound and is
-   itself a pre-named property: measured, not re-argued — trial the
-   fix in a private copy (worktree), verify output equivalence,
-   interleave control runs, take medians; noise keeps the item a
-   suggestion. Each run must name the specific unprovable property it
-   exercises; no exploratory "let's see what happens" runs.
+   unaided, so the new button actually does something. A carried speed
+   bound is measured, never re-argued or asserted away. Each run must
+   name the specific unprovable property it exercises; no exploratory
+   "let's see what happens" runs.
 3. **Final gate:** one concluding empirical run confirming the real
    environment does not contradict the formal gate's assumptions
    (toolchain versions, config, data shape). A contradiction voids the
