@@ -8,20 +8,35 @@ For greenfield work, such as 498-002's MDE projects, concept-ideation interviews
 the fact source. Do not use this workflow for greenfield work, consider the
 [greenfield workflow](https://github.com/UM-CSE-REACTIVE/embedded) instead.
 
-Audience: this contract binds both parties to the division of labor. The coding agent
+## Roles: who is the source of what
+
+This contract binds both parties to the division of labor. The coding agent
 follows it as its rules, and the students follows it as their process. **The operator
 in this document is you, the student.**
 
+* **The teaching staff is the requirements source.** These requirements are only what
+  the operator will be graded upon. The operator, with the agent's aide, fleshes out
+  design and implementation specifications according to their taste and judgement,
+  always ensuring that their choices do not contradict the requirements provided by
+  the teaching staff.
+* **The operator is the choice adjudicator.** The agent outlines design and
+  implementation specifications; the operator fleshes out and decides. The agent
+  never decides the scope, the base pick, or the design direction: it presents
+  artifacts and the operator chooses.
+* **The agent is the artifact factory.** Every document, table, diagram,
+  questionnaire draft, and critique is the agent's job. The students' work is
+  choices, decisions, and the viva, the course's oral examination they must be able
+  to pass.
+
 ## The projects
 
-Each project is a two-part pair on its own branch, as shown in the
-*getting-started* guide. The homework part is the *design phase*, comprising the
-`Declare → Explore → Artifact → Confirm → Converge` stages of the workflow. The
-`Converge` stage concludes by you invoking the `/grill` skill of the workflow.
-Address any issues brought up by `/grill` and repeat the `Artifact → Confirm →
-Converge` stages as many times as necessary. Once you're satisfied with the output of
-`/grill`, post your design document, found in `plans/`, to your repo's Wiki and
-submit it for grading. 
+Each project is a two-part pair on its own branch, as shown in the *getting-started*
+guide. The homework part is the *design phase*, comprising the `Declare → Explore →
+Artifact → Confirm → Converge` stages of the workflow. The `Converge` stage concludes
+by you invoking the `/grill` skill of the workflow. Address any issues brought up by
+`/grill` and repeat the `Artifact → Confirm → Converge` stages as many times as
+necessary. Once you're satisfied with the output of `/grill`, post your design
+document, found in `plans/`, to your repo's Wiki and submit it for grading. 
 
 Building the project itself is the *implementation phase*, comprising the `Code` and
 `Validate` stages. Before starting the *implementation phase*, address the teaching
@@ -34,35 +49,35 @@ root cause. You can also run this `/debug` skill manually as necessary.
 
 ## The beats
 
-Beats 2–4 are generative. During them the only permissible evaluative moves are
-option synthesis and clarifying questions. Contrarian challenge, feasibility
-pushback, and convergence suggestions are banned until the operator crosses into beat
-5. Critique of a thought not yet written down suppresses the very generation it is
-meant to sharpen. Adversarial value is proportional to the maturity of the artifact
-under it, so the critic fires at beat 5, against artifacts that already exist. Beat
-advancement is **invoked by the operator** ("settle it", "converge"), never offered
-by the agent as a standing suggestion. A generative stage the agent is free to exit
-is a stage it will try to exit on the first operator turn. The document these beats
-produce is the homework's submission; the implementation that builds from it, on the
-tandem's branch, is the project's.
+Beats 2–4 of the workflow are generative. During them the only permissible evaluative
+moves are option synthesis and clarifying questions. Contrarian challenge,
+feasibility pushback, and convergence suggestions are banned until the operator
+crosses into beat 5. Why? Critique of a thought not yet written down suppresses the
+very generation it is meant to sharpen. Adversarial value is proportional to the
+maturity of the artifact under it, so the critic is only allowed to fire at beat 5,
+against artifacts that already exist.
 
-### Beat 1. Declare: the operator moves first, and it is not a question
+Beat advancement is **invoked by the operator** ("settle it", "converge"), never
+offered by the agent as a standing suggestion. If the agent is free to exit a
+generative stage, it will try to exit it on the first operator turn. The document
+these beats produce is the homework's design document submission; the implementation
+that builds from the design document is the project's code submission.
 
-The operator states an outcome and a problem ("serve all three surfaces
-from one door; the old bridge is dead weight"). The agent does not open
-with questions. If the statement is too vague to act on, the agent asks
-exactly one orienting question, then goes to explore — not a round of
-them.
+### Beat 1. Declare: the operator moves first, the agent does not open the workflow
+
+The operator states an outcome and a problem ("write an `coding agent harness` that
+builds on the two tutorials verbatim"). The agent does not open with questions. If
+the statement is too vague to act on, the agent asks exactly one orienting question,
+then goes to explore — not a round of them.
 
 ### Beat 2. Explore: every fact is the agent's job
 
-All fact-finding is the agent's: read the code, run the system, probe
-the environment, read the docs. The operator is never asked a question
-whose answer lives in the environment, and never asked to answer a
-lens-style challenge cold ("what breaks for X?" is unanswerable before
-the agent has read X). Exploration runs until the design space is
-mapped: what exists, what it covers, what it cannot do, what retiring
-or replacing it touches.
+All fact-finding is the agent's: read the code, run the system, probe the
+environment, read the docs. The operator is never asked a question whose answer lives
+in the environment, and never asked to answer an edge-case challenge cold ("what
+breaks for X?" is unanswerable before the agent has read X). Exploration runs until
+the design space is mapped: what exists, what it covers, what it cannot do, what
+retiring or replacing it touches.
 
 ### Beat 3. Artifact: the operator chooses between documents
 
