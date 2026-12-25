@@ -96,6 +96,42 @@ are the design document. Code submissions come after the design, code review, an
 validation sessions, so no code is graded before the design has survived review and
 testing.
 
+## Architecture Baseline
+
+> **Standing rules.** This section and **Master Competency** below hold for every
+> tutorial, homework, and project in this course. Assignment specs add instances and
+> never override them.
+
+The architecture, separation of concerns, code structure and naming must match those of the
+tutorials. If your code has a different structure or naming scheme we **will not grade it**
+and you will receive ZERO points. This baseline binds all six tutorials. An assignment spec
+states where it also binds that assignment's two-part homework and project.
+
+Compatibility, in both directions:
+- Your tutorial front ends must work with our back end on `mada.eecs.umich.edu`.
+- Your tutorial front ends must continue to work with your project back end.
+- Our tutorial front ends must work with your cloud-hosted tutorial and project back end.
+
+One major implication of the interoperability requirement is that you cannot modify the
+API and data format used to communicate with the back-end harness, nor introduce new ones
+beyond those an assignment spec defines. Each such endpoint must re-use the `OpenAIRequest`
+data format **as is**. You also **cannot modify the SQLite database schema** used by the backend.
+
+## Master Competency
+
+During viva (in-person oral exams), you will be asked to do one or more of the following:
+- pinpoint where in your code certain functionalities are implemented,
+- explain how your code implements certain functionalities,
+- explain what a certain piece of your code does and why your program needs it---what are the
+  consequences of removing it,
+- modify your code to achieve a specific outcome,
+- provide engineering justification for your design and implementation choices, and/or
+- provide alternative design and/or implementation and discuss the pros and cons.
+
+The above encompasses both the code in the tutorials, which must be an integral part of
+your projects, and code you wrote in addition. If you are late to or absent from a viva, you and your
+team will receive ZERO points for questions not answered correctly and in depth.
+
 ## Keeping current with the course
 
 The course staff may update this repo during the semester (skill fixes, rule
