@@ -60,8 +60,8 @@ documentation; verify against your harness's own docs if anything misbehaves.
 carries the rules. Tell it: "read `WORKFLOW.md` and start beat 1." The contract tells
 the agent how to behave for the rest of the project: it explores, builds artifacts,
 and asks you for decisions you **must** make to complete the assignments; it never
-writes code before beat 6. You are also **required** to read `WORKFLOW.md` also to
-familiarize yourself with the cadence of the workflow.
+writes code before the implementation phase. You are also **required** to read
+`WORKFLOW.md` also to familiarize yourself with the cadence of the workflow.
 
 **Step 3 — know the commands.** Type them exactly, lowercase:
 
