@@ -11,7 +11,7 @@ the fact source. Do not use this workflow for greenfield work, consider the
 ## Roles: who is the source of what
 
 This contract binds both parties to the division of labor. The coding agent follows
-it as its rules, and the students follows it as their process. **The operator in this
+it as its rules, and students follow it as their process. **The operator in this
 document is you, the student.**
 
 * **The teaching staff is the requirements source.** These requirements state only what
