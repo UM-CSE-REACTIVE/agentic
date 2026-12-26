@@ -35,8 +35,9 @@ guide. The homework part is the *design phase*, comprising the `Declare → Expl
 Artifact → Confirm → Converge` stages or *beats* of the workflow. The `Converge`
 stage concludes by you invoking the `/grill` skill of the workflow, which writes the
 design into `plans/` per the skeleton in `AGENTS.md` and closes with the naive-reader
-audit (the required hostile read is recommended for the most open-ended part of the
-design, the piece with no reference solution). Address any issues brought up by
+audit (the hostile read is recommended for the most open-ended part of the
+design, the piece with no reference solution, and required for design with operational
+failure mode). Address any issues brought up by
 `/grill` and repeat the `Artifact → Confirm → Converge` stages as many times as
 necessary. Once you're satisfied with the output of `/grill`, post your design
 document, found in `plans/`, to your repo's Wiki and submit it for grading; staff or
@@ -116,8 +117,16 @@ resolved.
 Only when the artifacts and experiments have narrowed the space does the interview
 shape run: `/grill` works the settled frontier into a design tree, writes the plan
 draft per the skeleton in `AGENTS.md`, and closes with a stateless naive-reader audit
-(`comprehension` persona, `Mode: REVIEW`). The operator confirms shared understanding
-before the draft lands.
+(`comprehension` persona, `Mode: REVIEW`). The plan is both the decision record and
+the execution contract: per the skeleton, a plan that fans out names its `lane-mode`
+here, at plan-writing time — mid-run migration between shapes is not possible, so
+the implementation phase follows a shape that is already written. The **execution
+shape** is how the implementation gets written: by one agent working alone, or by
+parallel lanes. **A lane** is one file set that a single cold-context agent — no
+conversation history — writes by itself, reporting back what it changed. Build,
+run, test, and validate are never fanned out; they run once, on the integrated
+whole, under the `/exec` grant. The operator confirms shared understanding before
+the draft lands.
 
 **Required hostile read.** For plans whose failure modes are operational, such as
 daemons, relays, state machines, and concurrency, add one more audit before the draft
@@ -141,18 +150,14 @@ in one sentence and the remaining questions are preferences, not facts.
 
 ## The implementation phase
 
-The implementation is not a beat. It is the *implementation phase* that resumes from
-the frozen, annotated design — annotations addressed first — and it runs in two
-stages under an explicit execution grant per the rules layer.
+The *implementation phase* resumes from the frozen, annotated design,
+after teaching staff's annotations have been addressed. The implementation
+phase runs in two stages under an explicit execution grant per the rules layer.
 
 **Code**: your agent codes the implementation from the design on the assignment's own
-branch. The build procedure sizes the work and decides whether to perform the
-implementation as one task or to fan it out into multiple, parallel tasks; in all
-cases, follow the *execution plan* below.
-
-Then loop on `/review`: the skill runs on **code**, after implementation and before
+branch. Loop on `/review`: the skill runs on **code**, after implementation and before
 build, test, and validation; its findings report is adjudicated by **you**, the
-operator, never auto-applied, and the address-and-rebuild cycle repeats until you're
+operator, never auto-applied, and the address-and-recode cycle repeats until you're
 satisfied.
 
 **Validate**: then run `/exec` on your code, the three-gate protocol: build, run,
@@ -168,7 +173,7 @@ document; the implementation may deviate, but always on record.**
 
 A settled plan frequently fans out during the `Code` stage: multiple
 files, multiple languages, independent regions. The execution shape is
-one orchestrator session plus parallel cold-context executor children
+one orchestrator session plus parallel cold-context lane children
 (subagents where the harness has them; separate headless sessions
 where it does not):
 

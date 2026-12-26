@@ -32,7 +32,7 @@ Evaluate the raw feature concept for system architecture, scalability, and infra
 3. Report architecture risks and quota recommendations back to the orchestrator.
 
 ### IF Mode: REVIEW (Document Audit)
-Audit the target document file and line range specified by the caller:
+Audit the active specification scope supplied via `(ActiveScopeFiles, ReadOnlyContextFiles, RelativeRoot)` (where `RelativeRoot` is the repository root; single-file callers pass a single file and optional line range). Read `ReadOnlyContextFiles` selectively (for example, to spot dropped scenarios or contradictions against modified requirements) and never emit findings targeting paths or line ranges in `ReadOnlyContextFiles` outside `ActiveScopeFiles`. Semantic criteria in `Target Standard` may be satisfied across the combined `ActiveScopeFiles` rather than in a single file.
 
 1. **Verify Core Questions**: Read the active target scope (which may be a specific line range within a proposal) and cross-reference it with the **Target Standard** (provided by the orchestrator). Ensure all core questions or requirements defined in the standard are addressed.
 2. **Stress-Test Assumptions**: Critically evaluate the proposed design for logical consistency. Flag any assertions about system behavior, performance, or constraints that lack justification.
@@ -42,6 +42,10 @@ Audit the target document file and line range specified by the caller:
 * **Standard Compliance Gaps**: Missing answers to core questions defined in the Target Standard (e.g., missing cost estimates, success metrics, or risk sections).
 * **Faulty Assumptions**: Unbacked assertions about external system capabilities, data availability, or performance characteristics.
 * **Unmitigated Risks**: Scalability bottlenecks, single points of failure, security vulnerabilities, or operational complexities that the proposed design introduces but does not address.
+* **Cross-feature seam gaps**: a mechanism, format, or convention
+  defined for one feature and silently extended to, or unexamined
+  for, another sharing its infrastructure — unstated state ownership,
+  inherited UI constraints, reused protocol semantics.
 
 ---
 
@@ -52,7 +56,7 @@ Report your findings back to the orchestrator in plain, natural language.
 #### IF Mode: REVIEW
 For each finding, include:
 1. **Severity**: [Blocker | Major | Nit]
-2. **Affected Scope**: File path, line numbers, or architecture subsystem affected.
+2. **Affected Scope**: `<repo-relative-path> (lines X-Y, <section>)` and affected architecture subsystem.
 3. **Finding & Recommendation**: Technical description of the flaw or gap and actionable advice.
 
 #### IF Mode: BRAINSTORM
@@ -61,3 +65,4 @@ For each architecture or infrastructure risk, include:
 2. **Dimension**: Cost, Quota & Token Economics
 3. **Risk Description**: Peak QPS, resource bottleneck, or token budget ceiling.
 4. **Mitigation Requirement**: Mandatory architectural safeguard for the Concepts Brief/PRD.
+<!-- egm/update.sh: synced from google/elephant-goldfish-model @ b60338c -->

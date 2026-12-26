@@ -33,6 +33,11 @@ into the decisions that hang off it.
 - **No argument, non-empty session**: mine the current conversation as
   the artifact — same procedure.
 - **No argument, nothing to mine**: the tree starts at the root (what
+- **Seam inventory**: before round 1, list every pair of features or
+  components that share a resource — state store, API endpoint, data
+  format, UI chrome, protocol convention. For each seam, one node: is
+  ownership and behavior at the seam stated, or silently assumed?
+  Unstated seams enter the frontier as questions for the operator.
   is X, for whom/what, why now); say so and open round 1 there.
 
 ## Operator contract — what is expected of the operator per phase
@@ -111,3 +116,4 @@ subagents, open a fresh session and paste the persona file plus the draft
 path. Fold Blocker and Major findings back into the draft; report Nits to
 the operator for overrule. Done when the child reports clean or the
 operator accepts the residue.
+<!-- course fork (egm/update.sh): Phase-0 seam inventory added 2026-12-25; mattpocock upstream (grilling @ 688f28b) unaffected -->
