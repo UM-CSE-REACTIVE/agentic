@@ -1,13 +1,9 @@
-# Lab grading folders
-lab_grading/
-student_labs/
+# GitHub Pages
+CNAME
+index.html
 
-# EECS441 chatterd binary
-chatterd/chatterd
-chatterd/*/chatterd
+# harnessd binary
 harnessd/harnessd
-harnessd/*/harnessd
-media/
 
 # OS Metadata Hooks
 .DS_Store
