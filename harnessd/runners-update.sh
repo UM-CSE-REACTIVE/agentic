@@ -5,14 +5,14 @@
 # maintained line (above the DO NOT EDIT marker, plus pre-existing [apis]
 # entries) stays byte-identical.
 #
-# Usage: runners-update.sh [--reweight]
+# Usage: runners-update.sh [--all]
 #   Validation live-probes generated runner entries whose provider has
 #   a key (env var set, or keyless); entries failing the probe are
 #   commented out with a dated `# DOWN` note (429 counts as responsive:
 #   key valid, quota exhausted). Keyless providers are probed without an
 #   Authorization header. Entries already carrying a `# lat` timing (or a
 #   same-day `# DOWN`) are skipped — the timing stamp is undated, so
-#   --reweight is the only path that re-times and re-weights them.
+#   --all is the only path that re-times and re-weights them.
 #
 # State model for generated runner lines:
 #   active    usable now (keyless, or env var set and not probed-down)
@@ -27,11 +27,11 @@
 # already defined there is not regenerated).
 set -euo pipefail
 
-REWEIGHT=0
+ALL=0
 while [ $# -gt 0 ]; do
   case "$1" in
-    --reweight) REWEIGHT=1; shift ;;  # full-court weight reprobe (default: only new models weighted)
-    *) echo "usage: runners-update.sh [--reweight]" >&2; exit 2 ;;
+    --all) ALL=1; shift ;;  # full-court weight reprobe (default: only new models weighted)
+    *) echo "usage: runners-update.sh [--all]" >&2; exit 2 ;;
   esac
 done
 
@@ -72,7 +72,7 @@ else
   exit 1
 fi
 
-python3 - "$RUNNERS_TOML" "$CATALOG_FILE" "$(date +%F)" "1" "$REWEIGHT" <<'PYEOF'
+python3 - "$RUNNERS_TOML" "$CATALOG_FILE" "$(date +%F)" "1" "$ALL" <<'PYEOF'
 import json, os, re, socket, sys, tempfile, threading, urllib.error, urllib.request
 import random, time as _time
 from datetime import date
@@ -332,7 +332,7 @@ if validate:
             # verdict cache: ANY `# lat` comment is trusted as current
             # regardless of age — the timing stamp is undated, so entries
             # carrying one are never re-probed and timings go stale
-            # silently; --reweight is the only refresh path. Recovery from
+            # silently; --all is the only refresh path. Recovery from
             # a DOWN dated before today stays automatic (its note is dated).
             if "# lat" in ln:
                 n_cached += 1
@@ -458,7 +458,7 @@ if validate:
 
     # timing cache + responsiveness weights. Every probe updates the per-model
     # EWMA in the current time bucket (wd=Mon-Fri, we=Sat/Sun, α=0.75); weights
-    # are recomputed only for new models, or for all on --reweight — a weekend
+    # are recomputed only for new models, or for all on --all — a weekend
     # reweight and a business-hours reweight keep separate buckets, so neither
     # regime's numbers clobber the other's.
     bucket = "we" if date.today().weekday() >= 5 else "wd"
@@ -527,7 +527,7 @@ if validate and ewma:
               + f"· carried {len(ewma) - len(weighted_set)}", flush=True)
     else:
         print(f"weights: bucket {bucket} · carried {len(ewma)} (nothing to weight; "
-              + "use --reweight for a full-court reprobe)")
+              + "use --all for a full-court reprobe)")
 
 # final report vs the fresh catalog
 catalog_platforms = {m.get("platform") for m in catalog.get("models", [])}
