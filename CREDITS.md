@@ -26,8 +26,10 @@ which license.
   its restructuring pass (MIT; github.com/DietrichGebert/ponytail);
   the pass adapts the "judo" skill from cursor/plugins
   `thermo-nuclear-code-quality-review` (© 2026 Cursor, MIT;
-  www.skills.sh/cursor/plugins/thermo-nuclear-code-quality-review) —
-  static fork; the machinery that kept the fork synced to upstream was
+  www.skills.sh/cursor/plugins/thermo-nuclear-code-quality-review);
+  AI-shape checks adapted from jxnl/dots `audit-ai-code`
+  (github.com/jxnl/dots) — static fork; the machinery that kept the fork
+  synced to upstream was
   removed.
 - `skills/comprehension/persona.md`, `skills/design-critic/persona.md`
   — EGM swarm, Apache-2.0 (github.com/google/elephant-goldfish-model;

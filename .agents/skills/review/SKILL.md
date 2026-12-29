@@ -56,7 +56,11 @@ Changes no code.
    shared.
 4. **Missing test:** risky new logic (a branch, a parser, money,
    security, data writes, a bug fix) with no test that fails when it
-   breaks. One good test, not coverage.
+   breaks. One good test, not coverage. Test-shape smells count here
+   too: snapshot-only or mock-call-only assertions that pin output
+   shape or mock interactions instead of observable behavior. A
+   fixture-shaped branch in production code is a Must-fix bug — encode
+   the actual behavior or invariant instead.
 5. **Speed:** big slowdowns are problems. Small wins (work repeated in a
    hot loop) are suggestions; some software counts every millisecond. A
    non-obvious speed finding is a handoff, not a claim: name the
@@ -108,6 +112,8 @@ than inventing structural notes.
 - Propose the smallest fix that works. Prefer fixes that delete code.
   Never add layers, frameworks or config the problem does not need.
 - No style taste, no "consider", no vague worries.
+- Treat "AI-looking" as a quality smell, not a provenance claim:
+  findings name objective defects, never authorship.
 
 ## 5. Output
 
