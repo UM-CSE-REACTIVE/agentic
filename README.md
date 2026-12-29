@@ -26,8 +26,10 @@ agentic/
 ├── .agents/README.md    inventory of what else ships in .agents/
 └── .agents/skills/      (for Antigravity, Codex, pi)
     ├── grill/           converge a settled design into a plan draft
+    ├── coach/           viva-prep tutor: explain, dissect, quiz (HOWTO-COACH.md)
     ├── review/          code review: bugs, risk, leanness, restructuring
     ├── exec/            build, test, validate
+    ├── coach/           viva-prep tutor: explain, dissect, quiz (HOWTO-COACH.md)
     └── debug/           root cause before any fix
 ```
 
@@ -74,6 +76,9 @@ writes code before the implementation phase. You are also **required** to read
   prompts may still apply.
 - `/debug` — applies to *code*, and only when a bug surfaces; the agent must find the
   root cause before fixing anything.
+- `/coach` — optional viva-prep tutor (see `HOWTO-COACH.md`): dissects a file you
+  wrote, teaches a topic, or quizzes you on your recent commits with skeptical
+  grading. Never auto-invoked; nothing it produces is graded.
 
 Granting permission to run code is deliberate: by default, the agent writes code but
 never runs it. When it says it needs to run something to verify, reply with an
