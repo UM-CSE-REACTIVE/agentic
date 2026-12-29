@@ -10,7 +10,7 @@ repo is an optional study aid for exactly that practice.
 
 Your agent takes one of three roles, chosen by how you invoke it:
 
-- **`/coach src/harnessd/llmclear.rs`** — a code dissection. The agent
+- **`/coach harnessd/llmhandlers.py`** — a code dissection. The agent
   walks the file with you section by section: what it does, why it was
   built this way instead of the obvious alternative, and where it
   breaks first under real use. It checks your understanding at each
