@@ -49,7 +49,10 @@ Changes no code.
    applied in one caller while the shared function stays broken.
 2. **Risk:** security holes (injection, weak randomness, secrets,
    missing checks on input from users), data loss (errors swallowed,
-   writes in the wrong order, no transaction).
+   writes in the wrong order, no transaction). Hallucinated
+   AI-written dependencies: verify new imports, packages, APIs,
+   permissions, and defaults against project docs, lockfiles, or
+   official sources before trusting them.
 3. **Scale:** fine for one user, wrong for many: check-then-write races,
    the same work done by every process, memory or lists that only grow,
    a query per item, O(n^2) on big input, per-process state that must be
@@ -73,6 +76,8 @@ Changes no code.
      a new dependency for a few lines
    - yagni: abstraction with one implementation — one adapter is a
      hypothesis, not a seam; the second proves it — config nobody sets
+   - flag-soup: boolean-mode arguments and config-bag parameters in
+     existing APIs — explicit methods or cohesive parameter objects instead
    - merge: near-copies that must change together
    - split: one function doing several unrelated jobs, so it is hard to
      read or test. Split by job, never by line count, and never into
