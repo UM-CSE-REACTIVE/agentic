@@ -35,7 +35,10 @@ the operator can correct a misread.
 2. Check recent changes: `git diff`/`status`/`log`, config, dependency
    or environment drift.
 3. Read the failing code path end to end, not just the failing line.
-4. Write the causal chain: A → B → C → symptom. Name the evidence for
+4. Diff against a working analogue: find similar code that behaves
+   correctly and identify what differs — working-vs-broken is the
+   fastest causal evidence there is.
+5. Write the causal chain: A → B → C → symptom. Name the evidence for
    each arrow and every assumption an arrow rests on.
 
 ## Phase 2 — reproduction (dynamic; requires the exec grant)
@@ -59,7 +62,10 @@ fix. The chain must explain **all** symptoms — one unexplained symptom
 means the chain is unfinished; keep investigating. After confirmation:
 the minimal fix at the chain's root, never at a link. If two changes
 seem necessary, apply and verify one at a time so the cure is
-attributable.
+attributable. If three fixes fail consecutively, stop: either the
+chain is wrong or the problem is architectural. Document what was
+tried and present the redesign question to the operator — a fourth
+patch is not the next move.
 
 ## Red flags — stop
 
@@ -68,3 +74,13 @@ attributable.
 - A fix that passes the failing case but no arrow of the chain
   predicts.
 - Declaring done without re-running the original symptom.
+
+## Scenario playbooks
+
+- **It worked before:** `git bisect` to the breaking commit, compare
+  against the last known-good version, and name the assumption the
+  change violated — fix at the assumption's source.
+- **Intermittent:** races (shared mutable state), async operation
+  ordering, and timing dependencies come before anything else; make the
+  failure deterministic before attempting a fix — a fix for a flake you
+  cannot reproduce on demand is a guess.
