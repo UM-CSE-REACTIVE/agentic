@@ -45,3 +45,10 @@ which license.
   from blader/humanizer (MIT; github.com/blader/humanizer) —
   re-admitted against the course's own prose corpora; humanizer's
   add-facts license and reply-mode guidance excluded.
+- `.agents/skills/coach/` — viva-prep tutor adapted from LeeJuOh/
+  claude-code-zero `rubber-duck-tutor` (the coach and duck-verify modes;
+  MIT); learning-science mechanics adapted from learning-opportunities
+  by Dr. Cat Hicks (CC-BY-4.0;
+  github.com/DrCatHicks/learning-opportunities) — rewritten: the
+  auto-hook confrontation layer, telemetry, and compliance tracking are
+  not adopted; sessions are student-invoked only.
