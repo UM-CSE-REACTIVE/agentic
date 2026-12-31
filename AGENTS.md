@@ -60,7 +60,10 @@ acceptance criteria.
 5. **Hard boundaries — do NOT touch:** explicit file/dir exclusion list.
 6. **Acceptance criteria:** greppable or inspectable checks, plus the
    report format the worker returns (files edited, deviations and why,
-   ambiguities decided).
+   ambiguities decided; and a closing remaining-items review — the
+   outcome compared against the original request, not the last subtask,
+   what remains labeled requested / necessary / related / optional; none
+   is a valid answer, never invent work).
 
 A plan that fans out to parallel workers names its shape before
 execution: `lane-mode: subagent` (default — one orchestrator session

@@ -192,7 +192,11 @@ where it does not):
   session context to do its lane is a plan defect, not a brief problem.
 * **The brief mandate.** Every brief states what the child must leave
   behind: a report file (files edited, deviations with `[DEVIATION: …]`
-  markers, ambiguities decided, acceptance-criteria results). A worker
+  markers, ambiguities decided, acceptance-criteria results; and a
+  closing remaining-items review — outcome compared against the original
+  request, not the last subtask, what remains labeled requested /
+  necessary / related / optional; none is a valid answer, never invent
+  work). A worker
   that finishes its work without writing the report has failed the lane.
 * **Reports are the interface.** The orchestrator reads reports, not
   transcripts. A child that times out or dies is triaged from disk
