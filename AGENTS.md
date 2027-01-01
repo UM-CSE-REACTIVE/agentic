@@ -18,8 +18,8 @@ skill: there is nothing to invoke. Its three load-bearing lines:
   costs, and breakage go into documents; the smallest runnable thing
   settles what analysis cannot. Convergence interviews come last.
 
-Prose you author for `plans/` and the wiki follows the prose register under
-`.agents/` — read it before writing design prose. This file is the
+Prose you author for `plans/` and the wiki follows the prose register
+`.agents/VOICE.md` — read it before writing design prose. This file is the
 writing sample: where its prose and that register's negative list
 disagree, the prose wins.
 

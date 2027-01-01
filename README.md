@@ -82,7 +82,7 @@ writes code before the implementation phase. You are also **required** to read
 Granting permission to run code is deliberate: by default, the agent writes code but
 never runs it. When it says it needs to run something to verify, reply with an
 explicit *yes*, or type the exact command `/exec`. The protocol it then follows is
-the repo's verified-execution protocol, documented in `agents/AGENTS-EXEC.md`. You
+the repo's verified-execution protocol, documented in `.agents/skills/exec/RULES.md`. You
 may need to clone your repo twice and run two instances of your agent, one on your
 laptop and another on your backend server. Your laptop may not be set up to build,
 validate, test your back-end code (missing HTTPS support and SQLite db, for example)

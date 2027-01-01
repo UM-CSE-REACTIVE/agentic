@@ -48,9 +48,9 @@ run is needed, state the exact command and the property it exercises —
 **root-cause isolation** — and ask the operator for the grant ("to
 reproduce I need to run X; grant execution?"). On pi with the exec
 skill, the operator's grant is the exact `/exec` command, which loads
-AGENTS-EXEC.md; on any other harness, an explicit yes in the operator's
+RULES.md; on any other harness, an explicit yes in the operator's
 reply is the grant, and the session then runs under the three-gate
-protocol in `AGENTS-EXEC.md` with every reproduction run naming
+protocol in `RULES.md` with every reproduction run naming
 root-cause isolation as its property. Reproduce consistently before
 trusting a result; a non-reproducible failure means gather more
 evidence, never guess.

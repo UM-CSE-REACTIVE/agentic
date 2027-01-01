@@ -4,8 +4,8 @@ This directory holds the working design documents for the course's
 assignments — one markdown file per homework: `HW1.md`, `HW2.md`,
 `HW3.md`. The submitted copies live on your repo's GitHub wiki; this
 directory is where the work happens, versioned on the assignment's
-branch so every revision is diffable. Prose register: `AGENTS-VOICE.md` at the
-repo root — read it before authoring any prose here.
+branch so every revision is diffable. Prose register:
+`.agents/VOICE.md` — read it before authoring any prose here.
 
 ## What a plan file contains
 

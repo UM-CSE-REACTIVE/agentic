@@ -1,4 +1,4 @@
-# AGENTS-EXEC.md — the verified-execution protocol
+# RULES.md — the verified-execution protocol
 
 The grant mechanism for the Static Output Only rule in AGENTS.md. The
 operator suspends that rule with the exact command `/exec`; an explicit

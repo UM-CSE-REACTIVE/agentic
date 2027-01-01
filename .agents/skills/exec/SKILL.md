@@ -9,11 +9,11 @@ description: >
 
 # /exec — the execution grant
 
-On invocation: read `AGENTS-EXEC.md` at the repo root and follow its
+On invocation: read `RULES.md` in this skill's directory and follow its
 three-gate protocol in order. The gates suspend the write-only default
 for this session — code runs only as the protocol permits, and every
 run is verified as the protocol requires.
 
 Without this invocation, the write-only default holds: you write code
 but never run it. An explicit yes in chat grants one run, and
-`AGENTS-EXEC.md`'s protocol governs what happens after the yes.
+`RULES.md`'s protocol governs what happens after the yes.
